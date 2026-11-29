@@ -2229,6 +2229,74 @@
       ],
       "link": "https://www.actnoweducation.org/",
       "linkLabel": "ACT Now Education"
+    },
+    {
+      "org": "Red, White & Blue Virtual Hiring Fair — Center for Military & Family Advancement",
+      "what": "A free two-hour virtual hiring fair on Zoom for transitioning service members, veterans, military spouses, dependents, young adults and federal job seekers. Run by the Center for Military & Family Advancement, part of the Hampton Roads Workforce Council, and promoted by ACT Now Education. It is the online follow-up to the in-person Red, White & Blue Summit held in Norfolk in November 2026. Verified 28 November 2026 by opening the host's own Zoom registration page, which the QR on the flyer resolves to.",
+      "checked": "2026-11-28",
+      "deadline": "2026-12-08",
+      "facts": [
+        [
+          "When, per the host",
+          "The registration page states Dec 8, 2026, 11:00 AM, Eastern Time (US and Canada). It gives a START time only — no end time is published by the host. The flyer prints 11 AM to 1 PM ET. Two hours is the promoted duration; plan for it but do not schedule tightly against 1 PM."
+        ],
+        [
+          "Not restricted to Virginia",
+          "The registration form asks for State/Province and your connection to the military, and sets no geographic restriction on attendance. Anyone eligible can register from any state. The open roles themselves lean Hampton Roads, since that is where the employers are — worth attending if you are remote-open, relocating to the 757, or want practice talking to recruiters."
+        ],
+        [
+          "The Norfolk summit, online",
+          "The host's page opens: 'Missed us in Norfolk, or want to keep the momentum going?' The in-person Red, White & Blue Summit ran in Norfolk in November 2026. This is the virtual round for people who could not attend."
+        ],
+        [
+          "No employer list published",
+          "Nothing on the registration page names the attending employers. Employer counts circulating online — '29+ employers' and similar — come from the November in-person Norfolk event and do not describe this virtual session."
+        ],
+        [
+          "Official title differs",
+          "The host's page titles it 'Red, White & Blue Virtual Hiring Fair | Center for Military & Family Advancement'. The flyer calls it the Red, White & Blue Summit Virtual Hiring Fair. CMFA is the named host; Hampton Roads Workforce Council is the parent organisation, so the flyer's partnership line is accurate."
+        ],
+        [
+          "What to bring",
+          "An updated resume and a 30-second introduction: what you do, what you bring, the kind of role you want. Join on a computer with camera and microphone; business casual recommended. Free, registration required."
+        ]
+      ],
+      "link": "https://us02web.zoom.us/meeting/register/qX8hBFPVSjag7GbAx6-aXg",
+      "linkLabel": "Register on Zoom"
+    },
+    {
+      "org": "ACT Now Education — 15 VA benefits you earned but may not be using",
+      "what": "A fifteen-item card of VA benefits with dollar figures: SAH and SHA housing grants, automobile allowance, HISA home modifications, federal student loan discharge, VA loan funding fee waiver, extra GI Bill entitlement, caregiver stipend, clothing allowance, DEA, dental care, travel reimbursement, temporary 100% after surgery, VR&E and national cemetery burial. Every dollar figure on the card was checked against VA.gov on 29 November 2026 and all fifteen are correct as printed. Three conditions the card does not state are recorded below.",
+      "checked": "2026-11-29",
+      "deadline": null,
+      "facts": [
+        [
+          "All 15 figures verified",
+          "SAH $133,042 and SHA $26,654 (va.gov disability-housing-grants, FY2027); auto allowance $27,908.90 (special-benefit-allowance-rates, effective 1 Oct 2026); HISA $6,800/$2,000; clothing allowance $1,053.19 (effective 1 Dec 2025); DEA $1,621.00 per full-time month (chapter-35-rates, effective 1 Oct 2026 through 30 Sep 2027); travel 41.5 cents per mile. No figure on the card is wrong."
+        ],
+        [
+          "Clothing allowance deadline",
+          "You must qualify by August 1 of that year. The 2026 window closed on 1 August 2026, so the next opportunity is 1 August 2027. The card did not state any deadline; the remix adds it. Payments go out in September and October. Anyone paid a clothing allowance in 2022 or 2023 does not need to reapply annually — a new application is only needed to request an additional allowance."
+        ],
+        [
+          "Travel pay deductible",
+          "The 41.5 cents per mile is before a deductible of $3 one way, $6 round trip, capped at $18 per month. Once $18 is paid within a month, VA covers approved travel in full for the remainder of that month, so the deductible weighs on occasional appointments and is negligible for frequent care. VA may waive it in some cases."
+        ],
+        [
+          "Housing figures expire",
+          "$133,042 and $26,654 are fiscal-year 2027 maximums and reset on 1 October 2027. They have risen annually. Any project planned across that date should be re-checked against the then-current cap before signing."
+        ],
+        [
+          "HISA has two tiers",
+          "$6,800 applies to a service-connected disability, a compensable disability treated as service-connected, or a non-service-connected disability where the veteran holds a service-connected rating of at least 50 percent (ratings cannot be combined to reach it). $2,000 applies otherwise. The card prints only the $6,800 figure."
+        ],
+        [
+          "QR goes to the Rundown",
+          "The QR code on the card resolves to actnoweducation.org/weekly-rundown — the free Saturday Zoom session, not to any of the fifteen benefits. The benefit links are posted separately in the first two comments and all point to VA.gov."
+        ]
+      ],
+      "link": "https://www.va.gov/housing-assistance/disability-housing-grants/",
+      "linkLabel": "VA.gov disability housing grants"
     }
   ]
 }
