@@ -2297,6 +2297,40 @@
       ],
       "link": "https://www.va.gov/housing-assistance/disability-housing-grants/",
       "linkLabel": "VA.gov disability housing grants"
+    },
+    {
+      "org": "NextOp — Virtual Veteran Information Session with Niagara Power Transformer",
+      "what": "A free one-hour online information session run by NextOp, featuring Niagara Power Transformer of Buffalo NY, which is hiring Testers for its manufacturing plant and building a veteran candidate pipeline for 2027. Live Q&A with recruiters. Verified 30 November 2026: the QR on the flyer and the registration link both resolve to NextOp's own event page.",
+      "checked": "2026-11-30",
+      "deadline": "2026-12-02",
+      "facts": [
+        [
+          "Employer name is wrong",
+          "The flyer and NextOp's own event page both print 'Niagra Power Technology'. No company of that name exists. The employer is Niagara Power Transformer (Niagara Power Transformer LLC per its own site), 1755 Dale Road, Buffalo NY 14225, niagarapowertransformer.com. Both words are wrong — misspelled first name, wrong second name — so anyone searching the printed name finds nothing. The remix corrects it on the card."
+        ],
+        [
+          "When",
+          "Wednesday 2 December 2026, 11:00 AM to 12:00 PM CST, which is 12:00 to 1:00 PM ET. Free, online, registration required. Registering consents to photography and video NextOp may use for marketing."
+        ],
+        [
+          "The 2027 pipeline is funded",
+          "Governor Hochul announced the groundbreaking of Niagara Power Transformer's expansion on 23 October 2026: more than $71 million, roughly 96,000 sq ft added to the Buffalo plant, transformer output up about 50 percent, and an expected 73 new jobs in Erie County. The flyer says 'building a veteran talent pipeline for 2027' without saying why; this is why."
+        ],
+        [
+          "Likely 2nd shift — ask",
+          "The company's own careers page lists its Tester opening as 'Tester (2nd Shift)', and most of its production roles — welder fabricator, control box assembler, production supervisor — are also listed as 2nd shift. The flyer does not state a shift. NextOp may be recruiting for a different one, so treat this as a question for the Q&A rather than a settled fact, but it matters a great deal to anyone considering relocation."
+        ],
+        [
+          "$30/hr is NextOp's figure",
+          "NextOp states 'starting at $30/hr'. Niagara Power Transformer publishes no rate of its own; its careers page says only 'Above-average pay and great benefits for all employees.' Nothing contradicts the figure, but it is unconfirmed by the employer, so confirm base rate and any shift differential with the recruiter."
+        ],
+        [
+          "Role and location",
+          "Testers run electrical acceptance checks on large liquid-filled power transformers built for electric utility and industrial customers. Onsite in Buffalo NY — no remote option. Military experience substitutes for the education requirement. Relocation assistance 'may be available' for out-of-state candidates; the amount is unspecified."
+        ]
+      ],
+      "link": "https://nextopvets.org/event/2-december-2026-virtual-veteran-information-session/",
+      "linkLabel": "Register with NextOp"
     }
   ]
 }
