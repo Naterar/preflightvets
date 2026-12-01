@@ -2331,6 +2331,40 @@
       ],
       "link": "https://nextopvets.org/event/2-december-2026-virtual-veteran-information-session/",
       "linkLabel": "Register with NextOp"
+    },
+    {
+      "org": "MISSION UNITED (United Way Broward) — Veterans Treatment Court mentors",
+      "what": "Volunteer veteran mentors wanted for the Broward Veterans Treatment Court, which supports veterans facing nonviolent criminal charges through treatment, accountability and community support. Mentors provide peer support, guidance through the court process, accountability and connection to veteran resources. Standing opportunity, Broward County Florida. Verified 1 December 2026.",
+      "checked": "2026-12-01",
+      "deadline": null,
+      "facts": [
+        [
+          "Direct sign-up form",
+          "United Way Broward runs a dedicated mentor form at unitedwaybroward.org/form/contact-veteran-mentor-form — confirmed live, titled 'Contact Veteran Mentor Form', asking first name, last name, email, phone and a message. This is the actual way in and is the single most useful thing to pass on."
+        ],
+        [
+          "The QR stops short",
+          "The flyer's QR and the shared link both resolve to unitedwaybroward.org/node/208. That page is live and does say MISSION UNITED 'is seeking Veteran mentors', so nothing is false — but it carries no application form, no named contact and no email, only the general switchboard. Anyone who scans it is left without a next step."
+        ],
+        [
+          "Confirmed qualifications",
+          "The United Way page confirms two of the flyer's four: honorably discharged U.S. Armed Forces veteran, and a commitment of two to three hours per week."
+        ],
+        [
+          "Unconfirmed on UW's site",
+          "The six-month minimum commitment and the mentor training plus court observation requirement appear on the programme flyer but could not be confirmed anywhere on United Way Broward's own site. Neither is contradicted and both are standard for a treatment-court mentor programme — treat as very likely accurate, worth confirming on contact."
+        ],
+        [
+          "Walk-in and phone",
+          "MISSION UNITED Veterans Resource Center, 320 SE 9th Street, Fort Lauderdale FL 33316, open Mondays and Thursdays 10:00 AM to 2:00 PM. Phone 954-462-4850 (also given as 954.4.United). Main office: Ansin Building, 1300 S Andrews Ave, Fort Lauderdale FL 33316."
+        ],
+        [
+          "Flyer domain works",
+          "missionunitedbroward.org, printed on the flyer, redirects to unitedwaybroward.org. It resolves correctly, so there is nothing to correct there."
+        ]
+      ],
+      "link": "https://www.unitedwaybroward.org/form/contact-veteran-mentor-form",
+      "linkLabel": "Contact Veteran Mentor Form"
     }
   ]
 }
