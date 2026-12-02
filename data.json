@@ -2365,6 +2365,44 @@
       ],
       "link": "https://www.unitedwaybroward.org/form/contact-veteran-mentor-form",
       "linkLabel": "Contact Veteran Mentor Form"
+    },
+    {
+      "org": "SMART Scholarship-for-Service — Department of War",
+      "what": "Full tuition plus an annual stipend of $30,000 to $46,000 by degree level, book and health allowances, mentorship, paid summer internships at a Department of War facility, and guaranteed civilian DoW employment after graduation, in exchange for one year of service per year funded. Open to bachelor's, master's and doctoral students in 22 STEM disciplines. Verified 2 December 2026 against smartscholarship.org, read in the browser because the site is JS-rendered.",
+      "checked": "2026-12-02",
+      "deadline": "2026-12-04",
+      "facts": [
+        [
+          "Closes 5 PM ET, not midnight",
+          "SMART's site: 'Applications are open annually from August 1 to the first Friday in December.' The first Friday of December 2026 is the 4th, so the flyer's date is correct. The live countdown on their homepage read 2 days 10 hours on the morning of 2 December, putting the close at 5:00 PM Eastern on Friday 4 December. The flyer gives no time, and readers assume midnight."
+        ],
+        [
+          "No clearance needed to apply",
+          "The requirement is being ABLE to obtain and maintain one. SMART's eligibility page states: 'Security clearances are initiated by a scholar's Sponsoring Facility after award.' Applicants who do not currently hold a clearance are not excluded, though the flyer's wording reads like a gate."
+        ],
+        [
+          "High school seniors qualify",
+          "Eligibility was expanded to incoming college freshmen with no prior college credit, so high school seniors starting a STEM bachelor's in Fall 2027 can apply. Applicants must be 18 by 1 January 2028. The flyer says only 'STEM students'."
+        ],
+        [
+          "Department of War is correct",
+          "The programme describes itself as a Department of War (DoW) programme throughout its own site, including page titles and body copy. Not a misprint for Department of Defense."
+        ],
+        [
+          "Funding starts August 2027",
+          "Applicants request between one and five years of funding, which begins August 2027 for study in Fall 2027. This is not money for the current academic year. Summer internships are required for awards greater than 1.5 years."
+        ],
+        [
+          "Eligibility as printed",
+          "Citizenship of the US, Australia, Canada, New Zealand or the UK; cumulative 3.0 GPA on a 4.0 scale; enrolled in or attending a regionally accredited US college or university; one-for-one post-graduation service commitment as a DoW civilian. All four flyer items verified. Non-technical degrees — management, arts, humanities — are not funded."
+        ],
+        [
+          "Programme scale",
+          "203 sponsoring facilities, 6,510 scholarships awarded to date, and a 91% successful completion rate on the service commitment, per SMART's own figures."
+        ]
+      ],
+      "link": "https://www.smartscholarship.org/smart",
+      "linkLabel": "SMART Scholarship"
     }
   ]
 }
