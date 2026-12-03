@@ -2403,6 +2403,36 @@
       ],
       "link": "https://www.smartscholarship.org/smart",
       "linkLabel": "SMART Scholarship"
+    },
+    {
+      "org": "VetsinTech — Virtual Employer Meetup",
+      "what": "A free 105-minute online employer meetup for service members, veterans and military spouses at any experience level. Employers present open roles and the skills behind them, there is a live LinkedIn and resume review session, breakout rooms with employer partners, and a raffle. Named employers: Disney, DraftKings, Blue Origin, Leidos, Lockheed Martin, Adobe, Apple, Tenable. Verified 3 December 2026.",
+      "checked": "2026-12-03",
+      "deadline": "2026-12-03",
+      "facts": [
+        [
+          "Date and time confirmed",
+          "VetsinTech's own events page lists 'VetsinTech Employer Meetup (Virtual)' for December 3 2026, and their Eventbrite organiser page shows the event as 'Thursday - 2:00 PM PST' with tickets marked 'Sales end soon'. 2:00 PM PT corresponds to the flyer's 5:00 PM ET. Registration was open on the morning of the event."
+        ],
+        [
+          "Registration link",
+          "The QR resolves to eventbrite.com/e/2003306839685. VetsinTech's site also lists the event on RingCentral Events at events.ringcentral.com/events/vetsintech-employer-meetup-2026-12-03, but Eventbrite is the registration route given on the flyer."
+        ],
+        [
+          "No tech background needed",
+          "Explicitly open to all experience levels. The format — employers explaining open roles and the skills they want — is aimed at people who have not yet chosen a direction, not only at working engineers."
+        ],
+        [
+          "Bring a resume and LinkedIn",
+          "The agenda includes a live LinkedIn and resume review session. Attendees who join without either open get a fraction of the value, and the flyer does not say to prepare."
+        ],
+        [
+          "Breakout rooms are the point",
+          "Employer partners run breakout rooms. Choosing two employers before joining is worth more than circulating; the opening segment alone is not where hiring conversations happen."
+        ]
+      ],
+      "link": "https://www.eventbrite.com/e/2003306839685",
+      "linkLabel": "Register on Eventbrite"
     }
   ]
 }
