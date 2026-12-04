@@ -2433,6 +2433,36 @@
       ],
       "link": "https://www.eventbrite.com/e/2003306839685",
       "linkLabel": "Register on Eventbrite"
+    },
+    {
+      "org": "ACT Now Education Weekly Rundown — From Military Service to Fire Service",
+      "what": "A free virtual session on moving from military service into firefighting, wildland fire and forestry careers, featuring Sean 'SUNI' Sunahara, Chief Program Officer of the Forestry and Fire Recruitment Program (FFRP). Covers career paths, training and hiring pathways, and free training and career support. Followed by a run-through of ACT Now Education's free resources for the military community. Verified 4 December 2026 against FFRP's own biographies page.",
+      "checked": "2026-12-04",
+      "deadline": "2026-12-05",
+      "facts": [
+        [
+          "Speaker title confirmed",
+          "FFRP's own biographies page lists Sean Sunahara as Chief Program Officer. He joined FFRP in January 2024 and provides executive leadership for workforce development, training operations, interagency coordination and program compliance. He holds an Associate of Science in Firefighting and is completing a bachelor's at Southern Illinois University."
+        ],
+        [
+          "32 years, not all fire",
+          "The flyer credits '32+ Years of Fire Service Experience'. FFRP's bio says 'more than 32 years of public safety, military, and emergency management experience', across CAL FIRE, the U.S. Forest Service, the Department of Defense and the U.S. Marine Corps. He is also described as a decorated combat veteran of Operation Desert Shield/Storm. Much of the career is fire service but not all of it; the remix names the agencies instead, which is both accurate and more useful."
+        ],
+        [
+          "FFRP's core constituency",
+          "FFRP (legal entity: The Urban Association of Forestry and Fire Professionals, Inc., DBA FFRP, a 501(c)(3)) describes its programmes as serving formerly incarcerated people, with or without experience, who want to become firefighters. Royal Ramey is CEO and co-founder. The flyer does not claim FFRP is a veteran pipeline, but readers may assume it — the session is a career briefing, not a veteran-specific programme."
+        ],
+        [
+          "When and where",
+          "Saturday 5 December 2026, 1:00 PM ET / 10:00 AM PT, virtual and free. The QR and the flyer's printed address both resolve to actnoweducation.org/weekly-rundown."
+        ],
+        [
+          "Second-half resources",
+          "ACT Now follows the talk with its own free offerings: Splunk certifications, Coursera access, Google and IBM certificates, Security+, PMP, Scrum, CISSP, PHR and SHRM prep, the Career Compass jobs platform, Fortune 500 mentorship and transition guides. These are ACT Now's own claims and are not independently verified."
+        ]
+      ],
+      "link": "https://www.actnoweducation.org/weekly-rundown",
+      "linkLabel": "ACT Now Weekly Rundown"
     }
   ]
 }
