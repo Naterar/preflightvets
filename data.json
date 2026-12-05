@@ -2463,6 +2463,36 @@
       ],
       "link": "https://www.actnoweducation.org/weekly-rundown",
       "linkLabel": "ACT Now Weekly Rundown"
+    },
+    {
+      "org": "Ready Waypoint / ACT Now Education — Writing your book with AI",
+      "what": "A free one-hour live Zoom demo on using AI to turn business expertise into a book outline and a first chapter, while keeping the author's own voice. Live demo by Robbe Addis of Ready Waypoint, hosted by Jai Salters and Nicole Dhanraj PhD. Part of a free weekly series. Verified 5 December 2026 by opening the Zoom registration page in the browser.",
+      "checked": "2026-12-05",
+      "deadline": "2026-12-06",
+      "facts": [
+        [
+          "Same link as last session",
+          "The QR and the shared link both resolve to us02web.zoom.us/meeting/register/A1Mb8qPTSmKNKRSbNW5WvA — the identical URL used for the 28 November Ready Waypoint session. This is not a stale paste: it is one recurring registration for the series 'AI for Business Owners: Live Demos and Discussions'."
+        ],
+        [
+          "Zoom page is out of date",
+          "As of 5 December the registration page's banner still shows the November flyer ('Your inbox is running your business. You are not. Sat, Nov 28 - 6:00 PM ET') and its description still describes the email-triage demo. Nothing is broken, but anyone expecting a book workshop may assume the link is wrong and leave."
+        ],
+        [
+          "Pick the right occurrence",
+          "The page carries a date picker reading 'Please choose only one meeting to attend'. It defaults to Dec 6, 2026 03:00 PM, Eastern Time, which matches the flyer. Confirmed by zooming in — at low resolution the figure can be misread as 05:00 PM, so it was checked twice."
+        ],
+        [
+          "Free weekly series",
+          "Zoom describes it as 'a free weekly live session where business owners watch real AI tools in action and ask questions as they go'. Missing one Sunday does not mean missing the programme; registration puts you in front of the series."
+        ],
+        [
+          "Registration questions",
+          "The form asks first and last name, email, industry, organisation, whether you currently own a business, how long it has been running, how you use AI today, and one task you would like AI to take off your plate."
+        ]
+      ],
+      "link": "https://us02web.zoom.us/meeting/register/A1Mb8qPTSmKNKRSbNW5WvA",
+      "linkLabel": "Register on Zoom"
     }
   ]
 }
