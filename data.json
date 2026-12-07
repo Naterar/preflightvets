@@ -2493,6 +2493,74 @@
       ],
       "link": "https://us02web.zoom.us/meeting/register/A1Mb8qPTSmKNKRSbNW5WvA",
       "linkLabel": "Register on Zoom"
+    },
+    {
+      "org": "Gilman-McCain Scholarship — U.S. Department of State",
+      "what": "A $5,000 award toward credit-bearing study abroad or an international internship for undergraduate children and spouses of active or activated U.S. service members. 100 awards for the current academic year, no application fee. Verified 6 December 2026 against gilmanscholarship.org. Every figure on the source flyer is accurate; the items below are conditions and unlocks the flyer does not state.",
+      "checked": "2026-12-06",
+      "deadline": "2027-01-05",
+      "facts": [
+        [
+          "Any Title IV aid, not Pell",
+          "Gilman-McCain requires 'any type' of Title IV federal financial aid — subsidised or unsubsidised loans and work-study all count. This differs from the main Gilman scholarship, which requires a Pell Grant. Applicants familiar with the Pell rule commonly disqualify themselves in error."
+        ],
+        [
+          "Guard and Reserve included",
+          "Eligibility is child or spouse of active OR activated U.S. military personnel, and the Reserve and National Guard components are named on the eligibility list. The flyer's red footer reads 'for dependents of U.S. service members', which excludes spouses by implication and does not signal Guard or Reserve families at all. The remix corrects that line."
+        ],
+        [
+          "Two-year colleges count",
+          "The criterion is an undergraduate in good standing at an accredited U.S. two-year OR four-year institution, so community college students qualify."
+        ],
+        [
+          "Travel advisory limit",
+          "Destinations must carry a State Department Travel Advisory of Level 1 or 2. Level 3 and 4 locations are excluded, as are programmes at institutions on the NDAA Section 1286 list — currently affecting programmes in China, list dated 26 June 2026. Worth checking before choosing a programme."
+        ],
+        [
+          "The advisor deadline",
+          "Applications close Tuesday 5 January 2027 at 11:59pm Pacific (2:59am Eastern on the 6th); late applications are not accepted. The advisor certification deadline is Tuesday 12 January 2027 — a separate person's task, falling in the academic winter break. Applicants should notify their study abroad advisor well before the holiday."
+        ],
+        [
+          "Programme window and results",
+          "Eligible programmes start between 1 February and 31 October 2027, covering spring, Maymester, summer, fall and the 2027-28 academic year. Applicants are notified by email in February 2027. Proof of acceptance into the programme is required before funds are disbursed."
+        ]
+      ],
+      "link": "https://www.gilmanscholarship.org/program/gilman-mccain-scholarships/",
+      "linkLabel": "Gilman-McCain Scholarship"
+    },
+    {
+      "org": "VA + IBM SkillsBuild — free online tech courses",
+      "what": "More than 1,000 free online courses through the VA and IBM SkillsBuild in artificial intelligence, cybersecurity, data analytics, cloud computing and IT support, for beginners through advanced learners. Two formats: live guided learning experiences (GLEs) with fixed dates and weekly support, and self-paced independent learning available 24/7. Both earn industry-recognised digital credentials. Verified 7 December 2026 live on va.gov.",
+      "checked": "2026-12-07",
+      "deadline": "2026-12-18",
+      "facts": [
+        [
+          "Live cohorts ARE open",
+          "VA's page, last updated 3 December 2026, lists both under the heading 'Here are the GLEs available now'. Cybersecurity Fluency Pathway: enrollment 1-18 December 2026, training 21 December to 28 February 2027. AI Fluency Pathway: enrollment 1-21 December 2026, same training window. Both 10 weeks. Any claim that the guided cohorts are full or closed is contradicted by VA's own page."
+        ],
+        [
+          "Account before cohort",
+          "A SkillsBuild account must exist before a GLE can be joined. Creating one automatically directs the user to the section for veterans, service members, dependents and caregivers; enrollment links are then on the VA page. Two steps in that order, and only the second carries a deadline."
+        ],
+        [
+          "Eligibility, exactly",
+          "Age 18 or over, and one of: Veteran; active-duty service member; member of the National Guard or Reserve; spouse of a Veteran; child of a Veteran; caregiver of a Veteran. Note the last three are tied to a Veteran specifically. Caregivers are named explicitly."
+        ],
+        [
+          "Guided versus independent",
+          "GLEs are live structured courses with start and end dates, a weekly learning plan and ongoing support. Independent learning is self-paced and available at any time with no deadline. Both paths earn professional certificates and digital credentials that can be added to a LinkedIn profile."
+        ],
+        [
+          "What it does not include",
+          "The programme is courses and credentials only. VA's page describes no stipend, no equipment and no paid external exam vouchers, and does not promise employment."
+        ],
+        [
+          "Data sharing and support",
+          "Registering means SkillUp, IBM SkillsBuild's training delivery vendor, processes the learner's name and email and shares it with VA. Technical questions go to the in-account virtual assistant or ibmskillsbuild.va@skillup.online."
+        ]
+      ],
+      "link": "https://www.va.gov/education/other-va-education-benefits/ibm-skillsbuild-program/",
+      "linkLabel": "VA IBM SkillsBuild program"
     }
   ]
 }
