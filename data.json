@@ -2607,6 +2607,56 @@
       ],
       "link": "https://us02web.zoom.us/meeting/register/8qIYkgGZRFy6Jl7vFuRXXQ",
       "linkLabel": "Register on Zoom"
+    },
+    {
+      "org": "Duty to Data Center — ACT Now Education × Service to Success",
+      "what": "Paid Virginia training cohort into data center electrical and mechanical operations for the military community. $28/hour through four weeks of classroom and roughly five months of on-the-job training, with the opportunity to convert to a full-time Electrical Operations Technician role. Verified 9 December 2026 against the live application form.",
+      "checked": "2026-12-09",
+      "deadline": "2027-02-15",
+      "facts": [
+        [
+          "Pay, both phases",
+          "$28/hour throughout the training period — the application form states it covers the classroom weeks and the on-the-job months, not just one of them."
+        ],
+        [
+          "Classroom",
+          "Four weeks, 15 February to 12 March 2027. 120 instructional hours, primarily onsite at NOVA's Woodbridge campus with limited attendance at the Loudoun campus. The form asks applicants to confirm they can attend throughout and states that missing aspects of the training is not an option."
+        ],
+        [
+          "On the job",
+          "Approximately five months following successful completion of classroom training, with work locations primarily in the Louisa and Fredericksburg, Virginia areas."
+        ],
+        [
+          "The commute catch",
+          "Training and work are in different parts of the state. Fredericksburg is roughly 30 miles from Woodbridge, but Louisa is about 90 miles and two hours from the Alexandria area. A Northern Virginia applicant faces a very different drive in phase two than in phase one."
+        ],
+        [
+          "Conversion",
+          "Opportunity to convert full-time into an Electrical Operations Technician (EOT) role based on performance and successful completion. Explicitly an opportunity, not a guarantee."
+        ],
+        [
+          "Resume required",
+          "The application is a monday.com form and the resume upload is a required field. No deadline is posted anywhere; the cohort start date of 15 February is the effective cutoff."
+        ],
+        [
+          "Employer not named",
+          "Service to Success describes itself as a technical recruiting and marketing firm connecting professionals with leading employers. The hiring company is described only as a Fortune 500 tech company, and the form says 'our team'. Applicants should ask who the employer of record is during training."
+        ],
+        [
+          "Selection criteria",
+          "Candidates who may not have prior data center experience but demonstrate strong mechanical aptitude, technical curiosity, reliability and a genuine interest in the electrical and mechanical side of data center operations. No licence required; clearance optional."
+        ],
+        [
+          "The work itself",
+          "Hands-on equipment operations, mechanical and electrical systems exposure, facility operations, technical documentation, and safety-focused work within critical infrastructure environments. Physical, hands-on engineering work."
+        ],
+        [
+          "Eligibility",
+          "Transitioning service members, veterans, military spouses, and Guard and Reserve who live in Northern Virginia, Fredericksburg or the Richmond corridor. In person, no remote option."
+        ]
+      ],
+      "link": "https://servicetosuccess.com/dutytodatacenter",
+      "linkLabel": "Apply via Service to Success"
     }
   ]
 }
