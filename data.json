@@ -2657,6 +2657,56 @@
       ],
       "link": "https://servicetosuccess.com/dutytodatacenter",
       "linkLabel": "Apply via Service to Success"
+    },
+    {
+      "org": "SpouseWorks Scholarship (formerly MyCAA) — Military OneSource",
+      "what": "Department of War scholarship giving eligible military spouses up to $4,000 toward a license, certification, associate degree, or continuing education required to maintain a credential. The pay-grade ceiling was removed in July 2026 and it is now open across all ranks. Verified 10 December 2026 on the SpouseWorks portal and the live application site.",
+      "checked": "2026-12-10",
+      "deadline": null,
+      "facts": [
+        [
+          "Amount",
+          "Up to $4,000 lifetime. Widely reported as generally released at $2,000 per fiscal year, with a waiver available when upfront costs exceed that; the official pages state the $4,000 figure without the annual split, so confirm with a career coach."
+        ],
+        [
+          "All ranks, confirmed",
+          "The SpouseWorks portal states the scholarship is available 'regardless of their service member's rank or pay grade'. The pay-grade ceiling of O-1 to O-3 and W-1 to W-3 was removed on 27 July 2026. Spouses turned away in earlier years on rank should reapply."
+        ],
+        [
+          "Branches split two ways",
+          "The application portal lists different sets for the two routes. Active duty: Army, Marine Corps, Navy, Air Force, Space Force and Coast Guard. Guard and federal reserve on Title 10: Army, Marine Corps, Navy and Air Force only. Coast Guard eligibility therefore runs through the active-duty route."
+        ],
+        [
+          "Official pages disagree",
+          "militaryonesource.mil/benefits/spouseworks-scholarship lists five branches and omits the Coast Guard. The SpouseWorks portal article and mycaa.militaryonesource.mil both include it. The application site governs; a Coast Guard spouse reading only the benefits summary would wrongly rule themselves out."
+        ],
+        [
+          "14-day plan approval",
+          "Education and Training Plans are reviewed in the order received and can take up to 14 business days. The plan must be approved before financial assistance is released, and funding must be arranged before coursework begins — paying out of pocket first does not get reimbursed."
+        ],
+        [
+          "myAuth prerequisite",
+          "The application requires a myAuth account, the same login used for TRICARE Online. Registration also requires reading the fact sheet and terms and answering quiz questions correctly."
+        ],
+        [
+          "Coaching is a step",
+          "A scholarship coaching session with a SpouseWorks career coach is part of the application process, not an optional extra. Schedule through Military OneSource at 800-342-9647."
+        ],
+        [
+          "Who is excluded",
+          "Spouses married but legally separated from a member on Title 10 orders. Guard or reserve spouses whose sponsor is in warning orders or alert, post-deployment, demobilization or transition status."
+        ],
+        [
+          "Covers upkeep too",
+          "Continuing education required to maintain a professional license or certification is explicitly covered, so spouses already employed may qualify to keep a credential current rather than start something new."
+        ],
+        [
+          "Naming",
+          "SECO was renamed SpouseWorks in June 2026 and MyCAA became the SpouseWorks Scholarship. The program is now described as a Department of War program. The application portal still sits on a mycaa.militaryonesource.mil address."
+        ]
+      ],
+      "link": "https://spouseworks.militaryonesource.mil",
+      "linkLabel": "SpouseWorks — check eligibility"
     }
   ]
 }
