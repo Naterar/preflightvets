@@ -2707,6 +2707,190 @@
       ],
       "link": "https://spouseworks.militaryonesource.mil",
       "linkLabel": "SpouseWorks — check eligibility"
+    },
+    {
+      "org": "SkillBridge IT roles — ACT Now Education × Service to Success",
+      "what": "Two DoD SkillBridge openings for transitioning service members: Tier 2 Technical Support Specialist (Beaverton OR / Phoenix AZ) and Network Test Lab Engineer (Roseville CA hybrid / Andover MA). Verified 11 December 2026 against the full role listings on actnoweducation.org/skillbridge.",
+      "checked": "2026-12-11",
+      "deadline": null,
+      "facts": [
+        [
+          "Pay, not on the notice",
+          "The listings carry figures the circulated announcement omits. Tier 2: up to $120K potential post-program compensation, contingent on an employer offer. Network Test Lab Engineer: listed rate $35–$40/hr. Both read as post-program rates, not SkillBridge pay."
+        ],
+        [
+          "How SkillBridge pay works",
+          "Participants keep military pay and benefits during the program and the host company pays nothing. Any listed rate applies only if an offer follows, and completion does not guarantee employment."
+        ],
+        [
+          "Tier 2 requirements",
+          "SkillBridge eligibility; onsite in Beaverton OR or Phoenix AZ; 2–4 years help desk or technical support; Windows desktop and Windows Server environments; Microsoft 365 and Azure; networking fundamentals (TCP/IP, routing, VPNs, ports). Network+ or Microsoft certs preferred, specifically MS-900 and MS-102. Client is a Pacific Northwest managed services provider."
+        ],
+        [
+          "Lab engineer requirements",
+          "Networking fundamentals including IP addressing, subnetting, network security and the OSI model; hands-on configuring and troubleshooting networking equipment, servers or IT infrastructure; racking, stacking and cabling. Linux and virtualisation preferred. Ixia, Spirent or Viavi traffic-generation tools a plus. Lab holds thousands of enterprise networking devices."
+        ],
+        [
+          "180 days is a ceiling",
+          "Not a promise. Air Force (AFI 36-2671) and Space Force policy effective 31 March 2026 set rank-tiered caps of roughly 120 days for junior ranks, 90 for mid-grade and 60 for senior, with colonels needing an exception to policy. Most branches raised the approving authority to O-5 or above."
+        ],
+        [
+          "Baseline eligibility",
+          "At least 180 continuous days of active duty already served, expected separation within 180 days of the program start date, written command approval and a signed MOU. SkillBridge is explicitly not an entitlement and approval is never automatic."
+        ],
+        [
+          "No DIB tailwind here",
+          "A 3 June 2026 Secretary of War memo directs the services to approve SkillBridge with defense industrial base companies to the maximum extent possible, with an exception path around the rank caps. Neither host here is a DIB company — one is a managed services provider, the other an enterprise technology company — so that pathway does not apply."
+        ],
+        [
+          "How to apply",
+          "actnoweducation.org/skillbridge lists both roles in full. The flyer QR is a mailto to the point of contact, Nicole Dhanraj, at nicole.dhanraj@servicetosuccess.com, pre-filled with a SkillBridge IT Opportunities subject line. No application deadline is stated."
+        ]
+      ],
+      "link": "https://actnoweducation.org/skillbridge",
+      "linkLabel": "View both roles & apply"
+    },
+    {
+      "org": "Scholarship America — Veteran Scholarship for Educators",
+      "what": "Renewable scholarships for US military veterans pursuing K-12 careers — teaching, school counselling, school social work or school psychology. Roughly 100 awards, up to $50,000 over five years. Verified 12 December 2026 on Scholarship America's own program page.",
+      "checked": "2026-12-12",
+      "deadline": "2026-12-14",
+      "facts": [
+        [
+          "Deadline",
+          "14 December 2026 at 3:00 PM Central. Confirmed on Scholarship America's program page and in VA News coverage. Decisions are emailed in February and funds are paid in August, so an award covers the 2027–28 academic year rather than any current bill."
+        ],
+        [
+          "Award tiers",
+          "$10,000 a year at a four-year college or university; $5,000 a year at a two-year or vocational-technical institution; $1,000 for a state-approved alternative certification pathway. Part-time students receive half the listed amount — a detail absent from every summary circulating."
+        ],
+        [
+          "Reaching $50,000",
+          "Awards renew for up to four additional years, or until a bachelor's or master's is earned, whichever comes first. Renewal needs a cumulative 2.0 GPA and full-time enrolment in an eligible field. Some summaries say $40,000 by counting four years; the five-year maximum is $50,000."
+        ],
+        [
+          "The real obstacle",
+          "Three documents must be submitted electronically or the application is incomplete: a current complete transcript showing name, school, grades and credit hours per course and term (grade reports are not accepted); the first two pages of the most recent IRS Form 1040; and a DD214, VA Certificate or Letter of Eligibility. Social Security and bank numbers blacked out."
+        ],
+        [
+          "Three essays",
+          "On military service and how it shapes K-12 education and career goals; on personal and financial barriers to completing postsecondary education; and on plans to serve the community through K-12 plus what success looks like five years after graduating."
+        ],
+        [
+          "Still-drilling trap",
+          "The rule is honourably discharged and no longer drilling or serving by July 2027 — not already separated. Guard and Reserve members currently drilling but separating before that date qualify, and many will wrongly rule themselves out."
+        ],
+        [
+          "Other eligibility",
+          "High school or GED graduate, or a current undergraduate or graduate student. Full- or part-time enrolment for the whole upcoming academic year in an associate's, bachelor's or master's program, or an approved alternative certification route. Doctoral programs are not eligible. Minimum 2.0 GPA. Demonstrated financial need as calculated by Scholarship America. The institution must not be on federal warning or probationary status."
+        ],
+        [
+          "The .info link is genuine",
+          "The circulating short link scholarshipamerica.info/actnow sits on a different top-level domain from the official scholarshipamerica.org, which is the pattern Scholarship America's own guidance warns applicants about. Followed live on 12 December 2026 it is their partner tracking redirect and resolves to the official program page with ACT Now partner-marketing parameters. Going direct to scholarshipamerica.org is still what they recommend."
+        ],
+        [
+          "Selection",
+          "Scholarship America selects on academic performance, leadership and participation in school and community activities, and work experience. Not all applicants are selected; unsuccessful applicants may reapply in any year they qualify. Applicants should use a personal email address rather than a school or work one."
+        ]
+      ],
+      "link": "https://scholarshipamerica.org/scholarship/veteranscholarship/",
+      "linkLabel": "Apply — Scholarship America"
+    },
+    {
+      "org": "Five free tech training routes for the military community",
+      "what": "SANS Cyber Academy, Purdue Northwest CWCT, Onward to Opportunity, Per Scholas IT Support and Salesforce Military. All five are free to train; they differ on who pays the certification exam and under what condition. Verified 13 December 2026 against each program's own pages.",
+      "checked": "2026-12-13",
+      "deadline": null,
+      "facts": [
+        [
+          "SANS — exam included",
+          "100% free and merit-based. Three courses — SEC275 to GFACT, SEC401 to GSEC, SEC504 to GCIH — with the GIAC exam included in each. Roughly 9–12 months, each course about 150 hours inside a three-month window. Each exam must be passed to advance."
+        ],
+        [
+          "SANS — who is excluded",
+          "Applicants who already hold a GIAC certification, advanced certifications or cyber work experience are generally not eligible. US citizens or legal permanent residents only; active-duty must be within six months of separation. Competitive review, limited seats, timed one-sitting aptitude assessment, then interviews."
+        ],
+        [
+          "SANS — not always open",
+          "Applications run in windows rather than year-round; the program page lists spring and autumn 2027 cycles and says deadlines are strictly enforced. SANS separately describes quarterly cycles, so check the page for the next window before planning around it."
+        ],
+        [
+          "SANS — retired names",
+          "From 2025 all North American mission training academies, including the SANS Veterans Academy, Women's Academy and Diversity Academy, operate under the single SANS Cyber Academy banner. Veterans searching for VetSuccess or Veterans Academy should look here."
+        ],
+        [
+          "Purdue CWCT — 90% rule",
+          "Free online certification training, but the exam voucher is conditional: a voucher is purchased only for those who score 90% or higher on the post-assessment. Eight weeks of UCertify prep access is provided. Paths: AI Literacy, Artificial Intelligence, CWCT-Entry, Cybersecurity System Administration, Digital Forensics."
+        ],
+        [
+          "Purdue CWCT — eligibility",
+          "Transitioning active duty, active-duty military spouses, government employees, first responders, law enforcement and veterans. Explicitly excludes government contractors. Government-employee proof must come from HR, and a driver's licence is not accepted as proof."
+        ],
+        [
+          "O2O — one exam, conditional",
+          "Training and career coaching are free to all eligible participants, but the cost of one certification exam is covered only for those enrolling during transition from active duty, unemployed veterans, or military spouses. Everyone else keeps free access and pays their own exam fee."
+        ],
+        [
+          "O2O — scope",
+          "40+ certification tracks across cybersecurity, IT, business management, project management and customer service. 20–30 hours of coursework over a few months, online or in person across 15 training locations in 11 regions, with an IVMF advisor assigned."
+        ],
+        [
+          "Per Scholas — not remote",
+          "The IT Support course is offered in Newark and Plainfield, New Jersey only, in person or hybrid — not nationally and not remote. 12 weeks full time, 35 hours a week, 9:30 AM–4:30 PM ET Monday to Friday, plus 20 hours of free online prep before class. Cohort starting 11 January 2027 closes to applications 28 December 2026; next intake 22 March 2027, closing 8 March."
+        ],
+        [
+          "Salesforce Military",
+          "Free permanently. The voucher covers the roughly $200 certification exam fee. Open to current and transitioning service members, spouses and veterans of all eras from the US, Canada, UK, Australia and New Zealand, plus US Gold Star children. Eligibility is verified through Military Connect; classes are virtual and limited to one at a time. Their own pages give conflicting certification counts of 'up to 20' and '25+'."
+        ]
+      ],
+      "link": "https://www.sans.org/cyber-academy",
+      "linkLabel": "SANS Cyber Academy (one of five)"
+    },
+    {
+      "org": "Code Platoon — Intro to Coding LIVE",
+      "what": "Free three-week instructor-led Python course for veterans, service members and military families, with no previous coding experience required. Nine live virtual sessions, 27 hours total, run four times in 2027. Verified 14 December 2026 on Code Platoon's enrolment page and FAQ.",
+      "checked": "2026-12-14",
+      "deadline": null,
+      "facts": [
+        [
+          "Four 2027 cohorts",
+          "The enrolment page lists 15 March–1 April, 3–20 May, 12–29 July and 1–18 November 2027. Circulated notices push only the March dates with 'spots are limited', which is true per session but reads as a single chance. Missing one cohort is not missing the course."
+        ],
+        [
+          "Real time commitment",
+          "Nine live sessions at three hours each — 27 hours over three weeks, three evenings a week. Mondays, Wednesdays and Thursdays, 6:00–9:00 PM Central, which is 7:00–10:00 PM Eastern. Virtual and instructor-led."
+        ],
+        [
+          "Date arithmetic checks",
+          "15 March 2027 falls on a Monday and 1 April 2027 on a Thursday. Mon/Wed/Thu across that span gives exactly nine sessions: 15, 17, 18, 22, 24, 25, 29, 31 March and 1 April."
+        ],
+        [
+          "It is prep, not a bootcamp",
+          "The course is built to help students apply successfully to a coding bootcamp and to handle bootcamp application challenges. The page does not mention a certificate or any credential on completion, so it should be taken for the skills rather than for a résumé line."
+        ],
+        [
+          "Curriculum",
+          "Python syntax and structure, how to write and run basic programs, and problem-solving strategies. Based on the Intro to Python curriculum. No previous coding experience required."
+        ],
+        [
+          "Self-paced alternative",
+          "Code Platoon separately offers a free self-paced online Intro to Python course for the same audience, which can be started at any time without waiting for a cohort. Useful for anyone who cannot protect three evenings a week."
+        ],
+        [
+          "Eligibility",
+          "Veterans, active-duty service members and military family members. The enrolment page also frames it as open to anyone preparing for a coding bootcamp."
+        ],
+        [
+          "Where it leads",
+          "Code Platoon is a 501(c)(3) nonprofit running a full-stack software engineering bootcamp — roughly 15 weeks immersive or 28 weeks evening and weekend, covering Python, Django, JavaScript, HTML and CSS. That bootcamp is paid, and per Code Platoon's FAQ eligible students may use GI Bill or Veteran Readiness & Employment benefits. Older third-party write-ups cite VET TEC funding; confirm current options directly rather than relying on those."
+        ],
+        [
+          "Naming confusion",
+          "Older Code Platoon material describes a free self-paced 'Intro to Coding' course teaching JavaScript. The current Intro to Coding LIVE is Python-based and built on the Intro to Python curriculum, so older descriptions of the language taught are out of date."
+        ]
+      ],
+      "link": "https://launchyourcareer.codeplatoon.org/intro-coding-live",
+      "linkLabel": "Enrol — Code Platoon"
     }
   ]
 }
