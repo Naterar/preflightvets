@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Preflight Vets — verified veteran resources</title>
-<link rel="icon" type="image/png" href="preflight-logo-dark.png">
+<link rel="icon" type="image/png" href="preflight-logo-light.png">
 <meta name="description" content="Scholarships, hiring events, free training and benefits open to the military community. Every item confirmed against the organizer's own page before it goes up.">
 <meta property="og:title" content="Preflight Vets">
 <meta property="og:description" content="Verified veteran resources. Checked against the source, not copied off a graphic.">
@@ -18,17 +18,18 @@
    Entries come from data.json, sort by deadline, and move themselves to
    "Recently closed" once the date passes. Single committed light theme. */
 :root{
-  color-scheme: light;
-  --cream:#F2E7D2;
-  --paper:#E7D9BD;
-  --paper-2:#EFE3CA;
-  --ink:#241F1C;
-  --navy:#1E3A5C;
-  --red:#9E2A24;
-  --tan:#B08B5E;
-  --rule:rgba(36,31,28,.26);
-  --rule-soft:rgba(36,31,28,.14);
-  --dim:#6B5F52;
+  color-scheme: dark;
+  --cream:#0A1420;
+  --paper:#11212F;
+  --paper-2:#0D1A28;
+  --edge:rgba(34,214,242,.45);
+  --ink:#E6EEF7;
+  --navy:#22D6F2;
+  --red:#FF9E64;
+  --tan:#5E7B96;
+  --rule:rgba(34,214,242,.30);
+  --rule-soft:rgba(34,214,242,.16);
+  --dim:#8098B4;
   --display:'Alfa Slab One',Georgia,serif;
   --cond:'Oswald','Arial Narrow',sans-serif;
   --body:'IBM Plex Sans',system-ui,-apple-system,sans-serif;
@@ -41,16 +42,18 @@ body{
   -webkit-font-smoothing:antialiased;
   background:var(--cream);
   background-image:
-    radial-gradient(ellipse 1200px 700px at 22% 0%,rgba(255,255,255,.55) 0%,rgba(0,0,0,0) 60%),
-    radial-gradient(ellipse 900px 600px at 86% 30%,rgba(120,90,45,.10) 0%,rgba(0,0,0,0) 62%);
+    radial-gradient(ellipse 1200px 760px at 18% 0%,rgba(34,214,242,.17) 0%,rgba(0,0,0,0) 62%),
+    radial-gradient(ellipse 950px 760px at 88% 32%,rgba(255,158,100,.12) 0%,rgba(0,0,0,0) 64%);
   background-attachment:fixed;
 }
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;
+  background:repeating-linear-gradient(180deg,rgba(0,0,0,.22) 0 1px,transparent 1px 3px)}
 :focus-visible{outline:3px solid var(--red);outline-offset:3px}
 
-.stripe{display:flex;height:9px}
+.stripe{display:flex;height:9px;position:relative;z-index:1}
 .stripe i{flex:1}
 
-.wrap{max-width:1180px;margin:0 auto;
+.wrap{max-width:1180px;margin:0 auto;position:relative;z-index:1;
   padding-left:max(20px,env(safe-area-inset-left,0px));
   padding-right:max(20px,env(safe-area-inset-right,0px));
   padding-block:0 80px}
@@ -66,7 +69,7 @@ header img.mark{height:58px;width:auto;flex-shrink:0;display:block}
 .word{font-family:var(--cond);font-weight:700;font-size:28px;letter-spacing:.6px;
   text-transform:uppercase;line-height:1;color:var(--navy)}
 .word s{text-decoration:none;display:block;font-family:var(--mono);font-size:12px;
-  font-weight:500;letter-spacing:2.2px;color:#5A4E42;text-transform:uppercase;margin-top:6px}
+  font-weight:500;letter-spacing:2.2px;color:#8098B4;text-transform:uppercase;margin-top:6px}
 @media (min-width:1960px){ .word{font-size:34px} .word s{font-size:14px} }
 @media (min-width:2400px){ header img.mark{height:78px} .word{font-size:40px}
   .word s{font-size:15px;letter-spacing:2.6px} }
@@ -95,8 +98,8 @@ h1 em{font-style:normal;color:var(--red)}
 .list{display:grid;gap:22px;align-items:start}
 @media (min-width:1100px){ .list{grid-template-columns:repeat(auto-fit,minmax(430px,1fr))} }
 @media (min-width:2400px){ .list{grid-template-columns:repeat(auto-fit,minmax(560px,1fr));gap:26px} }
-.entry{background:var(--paper-2);border:2px solid var(--ink);padding:24px 25px;
-  box-shadow:6px 6px 0 rgba(36,31,28,.16);min-width:0;
+.entry{background:var(--paper-2);border:2px solid var(--edge);padding:24px 25px;
+  box-shadow:6px 6px 0 rgba(34,214,242,.20);min-width:0;
   display:flex;flex-direction:column;container-type:inline-size}
 .entry.shut{opacity:.58;box-shadow:none}
 .entry .org{font-family:var(--display);font-size:30px;line-height:1.06;color:var(--navy);
@@ -129,9 +132,9 @@ h1 em{font-style:normal;color:var(--red)}
 @container (min-width:720px){ .facts{grid-template-columns:minmax(0,215px) minmax(0,1fr)} }
 .go{display:inline-block;margin-top:auto;align-self:flex-start;font-family:var(--cond);
   font-size:17px;font-weight:600;letter-spacing:1.4px;text-transform:uppercase;
-  color:var(--cream);background:var(--navy);border:2px solid var(--ink);
+  color:var(--cream);background:var(--navy);border:2px solid var(--edge);
   padding:11px 18px;text-decoration:none;word-break:break-word;
-  box-shadow:4px 4px 0 rgba(36,31,28,.22);margin-top:22px}
+  box-shadow:4px 4px 0 rgba(34,214,242,.28);margin-top:22px}
 .go:hover{background:var(--red)}
 .go .dom{display:block;overflow-wrap:anywhere}
 .go .act{display:block;font-weight:500;font-size:14px;letter-spacing:1.1px;
@@ -151,8 +154,8 @@ h1 em{font-style:normal;color:var(--red)}
 .note{border:2px dashed var(--rule);padding:24px 25px;color:var(--ink);opacity:.8}
 
 /* ---- verified block ---- */
-.check{background:var(--paper);border:2px solid var(--ink);padding:26px 28px;
-  box-shadow:6px 6px 0 rgba(36,31,28,.16)}
+.check{background:var(--paper);border:2px solid var(--edge);padding:26px 28px;
+  box-shadow:6px 6px 0 rgba(34,214,242,.20)}
 .check ul{list-style:none;margin:0;padding:0;display:grid;gap:13px}
 @media (min-width:1100px){ .check ul{grid-template-columns:1fr 1fr;gap:13px 34px} }
 @media (min-width:2400px){ .check ul{grid-template-columns:repeat(3,1fr);gap:15px 44px}
@@ -168,11 +171,11 @@ h1 em{font-style:normal;color:var(--red)}
   max-width:600px}
 .follow a{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:start;
   text-decoration:none;color:inherit;background:var(--paper-2);
-  border:2px solid var(--ink);padding:20px 22px;
-  box-shadow:5px 5px 0 rgba(36,31,28,.17);
+  border:2px solid var(--edge);padding:20px 22px;
+  box-shadow:5px 5px 0 rgba(34,214,242,.20);
   transition:transform .12s ease,box-shadow .12s ease}
 .follow a:hover,.follow a:focus-visible{transform:translate(-2px,-2px);
-  box-shadow:8px 8px 0 rgba(36,31,28,.22)}
+  box-shadow:8px 8px 0 rgba(34,214,242,.28)}
 .follow .st{width:26px;height:26px;margin-top:4px;flex-shrink:0}
 .follow .plat{display:block;font-family:var(--cond);font-weight:700;font-size:15px;
   letter-spacing:2.6px;text-transform:uppercase;color:var(--red)}
@@ -180,7 +183,7 @@ h1 em{font-style:normal;color:var(--red)}
   color:var(--navy);margin-top:5px;word-break:break-all}
 .follow .why{display:block;font-size:15px;color:var(--dim);margin-top:7px;line-height:1.42}
 
-footer{margin-top:60px;padding-top:24px;border-top:2px solid var(--ink);
+footer{margin-top:60px;padding-top:24px;border-top:2px solid var(--edge);
   display:flex;gap:18px;flex-wrap:wrap;align-items:center;font-size:15px;color:var(--dim);
   font-family:var(--cond);letter-spacing:1.4px;text-transform:uppercase}
 footer a{color:var(--navy);font-weight:600}
@@ -191,15 +194,15 @@ footer .sp{flex-grow:1}
 <body>
 
 <div class="stripe">
-  <i style="background:#9E2A24"></i><i style="background:#F2E7D2"></i>
-  <i style="background:#1E3A5C"></i><i style="background:#F2E7D2"></i>
-  <i style="background:#9E2A24"></i>
+  <i style="background:#FF9E64"></i><i style="background:#0A1420"></i>
+  <i style="background:#22D6F2"></i><i style="background:#0A1420"></i>
+  <i style="background:#FF9E64"></i>
 </div>
 
 <div class="wrap">
 
   <header>
-    <img class="mark" src="preflight-logo-dark.png" width="584" height="629"
+    <img class="mark" src="preflight-logo-light.png" width="584" height="629"
          alt="Preflight Vets">
     <div class="word">Preflight Vets<s>verified before it&rsquo;s posted</s></div>
   </header>
@@ -247,11 +250,11 @@ footer .sp{flex-grow:1}
   </div>
   <div class="check">
     <ul>
-      <li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12.5 L9 18.5 L21 5" fill="none" stroke="#9E2A24" stroke-width="3.4" stroke-linecap="square"/></svg><span>Date and time confirmed against the organizer's own page</span></li>
-      <li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12.5 L9 18.5 L21 5" fill="none" stroke="#9E2A24" stroke-width="3.4" stroke-linecap="square"/></svg><span>Registration link opened and tested, not copied off a graphic</span></li>
-      <li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12.5 L9 18.5 L21 5" fill="none" stroke="#9E2A24" stroke-width="3.4" stroke-linecap="square"/></svg><span>Eligibility read in full, including the small print</span></li>
-      <li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12.5 L9 18.5 L21 5" fill="none" stroke="#9E2A24" stroke-width="3.4" stroke-linecap="square"/></svg><span>Cost stated, exam fees included</span></li>
-      <li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12.5 L9 18.5 L21 5" fill="none" stroke="#9E2A24" stroke-width="3.4" stroke-linecap="square"/></svg><span>If I can't confirm something, I say so instead of guessing</span></li>
+      <li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12.5 L9 18.5 L21 5" fill="none" stroke="#FF9E64" stroke-width="3.4" stroke-linecap="square"/></svg><span>Date and time confirmed against the organizer's own page</span></li>
+      <li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12.5 L9 18.5 L21 5" fill="none" stroke="#FF9E64" stroke-width="3.4" stroke-linecap="square"/></svg><span>Registration link opened and tested, not copied off a graphic</span></li>
+      <li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12.5 L9 18.5 L21 5" fill="none" stroke="#FF9E64" stroke-width="3.4" stroke-linecap="square"/></svg><span>Eligibility read in full, including the small print</span></li>
+      <li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12.5 L9 18.5 L21 5" fill="none" stroke="#FF9E64" stroke-width="3.4" stroke-linecap="square"/></svg><span>Cost stated, exam fees included</span></li>
+      <li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12.5 L9 18.5 L21 5" fill="none" stroke="#FF9E64" stroke-width="3.4" stroke-linecap="square"/></svg><span>If I can't confirm something, I say so instead of guessing</span></li>
     </ul>
     <p class="sig">// fifteen years as an aviation QA inspector. the habit transfers.</p>
   </div>
@@ -262,7 +265,7 @@ footer .sp{flex-grow:1}
   </div>
   <div class="follow">
     <a href="https://www.linkedin.com/in/roberto-natera/" rel="me">
-      <svg class="st" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 2 L28.6 18.4 L45 14.2 L31.5 24 L45 33.8 L28.6 29.6 L24 46 L19.4 29.6 L3 33.8 L16.5 24 L3 14.2 L19.4 18.4 Z" fill="#1E3A5C"/><circle cx="24" cy="24" r="4.6" fill="#F2E7D2"/></svg>
+      <svg class="st" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 2 L28.6 18.4 L45 14.2 L31.5 24 L45 33.8 L28.6 29.6 L24 46 L19.4 29.6 L3 33.8 L16.5 24 L3 14.2 L19.4 18.4 Z" fill="#22D6F2"/><circle cx="24" cy="24" r="4.6" fill="#0A1420"/></svg>
       <span>
         <span class="plat">LinkedIn</span>
         <span class="at">in/roberto-natera</span>
@@ -307,7 +310,7 @@ footer .sp{flex-grow:1}
       var path = document.createElementNS(NS, 'path');
       path.setAttribute('d', d);
       path.setAttribute('fill', 'none');
-      path.setAttribute('stroke', '#241F1C');
+      path.setAttribute('stroke', 'rgba(34,214,242,.55)');
       path.setAttribute('stroke-width', '3');
       path.setAttribute('stroke-linecap', 'round');
       svg.appendChild(path);
