@@ -3045,6 +3045,56 @@
    ],
    "link": "https://www.usajobs.gov/Event/5816",
    "linkLabel": "USAJOBS — STARCOM Virtual Career Fair"
+  },
+  {
+   "org": "Per Scholas — AI Native Software Development",
+   "what": "Free 15-week full-time software development course taught with GitHub Copilot and ChatGPT, running 11 January to 27 April 2027, remote but limited to the Atlanta, Columbus, New York City and Pittsburgh Area campus service areas. Applications close 28 December 2026. Verified 18 December 2026 against the Per Scholas course page, pre-training income policy, work authorization policy and admissions FAQs.",
+   "checked": "2026-12-18",
+   "deadline": "2026-12-28",
+   "facts": [
+    [
+     "Remote means near a campus",
+     "The flyer says REMOTE in large type and lists the eligible campus service areas in small print at the bottom. Per Scholas' own FAQ is blunter: remote learners must live within commutable distance of a Per Scholas campus, and they state they cannot make exceptions due to licensing restrictions. This course is offered in Atlanta, Columbus, New York City and the Pittsburgh Area only."
+    ],
+    [
+     "Earned pay only for income",
+     "The pre-training income policy requires household or individual income below 80% of the campus-based Area Median Income as set by HUD. Income is defined as earned income only — wages, salaries, tips and other taxable employee pay. It explicitly excludes savings, benefits, passive income, child support and inheritance funds. Anyone unemployed for more than 90 days counts as zero income; if the last job ended within 90 days, that job's income still counts."
+    ],
+    [
+     "Veterans: ask about VA pay",
+     "Because the income policy lists benefits among what does not count, a veteran living on VA compensation may read as low or zero earned income under the policy as written. Per Scholas does not address VA compensation by name, so applicants should ask an admissions lead directly rather than assuming either way. This is the difference between eligible and not for a large share of the military community."
+    ],
+    [
+     "The real week is 45-55 hours",
+     "The course page lists 35 hours a week of instructor-led class, Monday to Friday 9:30 AM to 4:30 PM ET, and adds that students should expect 10 to 20 hours of outside study per week. Per Scholas also states plainly that it does not pay learners to attend. Holding a full-time job alongside this is not realistic."
+    ],
+    [
+     "Week one absence ends it",
+     "Per Scholas treats week one as an observation week. Any absence during the first week results in immediate dismissal from the course, and an absence is defined as missing three or more hours in any given day. Sort childcare, transport and appointments before day one, not during week one."
+    ],
+    [
+     "Work auth must outlast class",
+     "The work authorization policy requires documentation valid for at least six months beyond the program's graduation date, not merely valid at enrolment. With graduation on 27 April 2027, that means authorization running to late October 2027 at minimum."
+    ],
+    [
+     "National Remote is paused",
+     "For anyone outside the four service areas, Per Scholas runs a National Remote campus open to applicants from any US city. However their own next-steps page currently states that National courses are TBD and the admissions process remains paused, and residency eligibility varies by course with some states excluded by licensing. The realistic action is the National Remote interest form rather than an application."
+    ],
+    [
+     "More tech than listed",
+     "The flyer names HTML, CSS, JavaScript, React, Node.js and MongoDB. The course page also lists Express.js, Visual Studio Code, Figma, Git and GitHub, and JWT and OAuth authentication, alongside GitHub Copilot and ChatGPT."
+    ],
+    [
+     "Credit toward a WGU degree",
+     "Per Scholas is not an accredited institution, but through a relationship with Western Governors University its alumni can use the training toward academic credit at WGU and receive discounted tuition. This appears on their FAQ rather than on any course flyer."
+    ],
+    [
+     "Cost is genuinely zero",
+     "Per Scholas states there are no fees before, during or after training, and that tuition, materials and certification costs are covered. The two AI badges in this course are included at no cost. There is no stipend and no payment to learners."
+    ]
+   ],
+   "link": "https://www.perscholas.org/courses/ai-native-software-development/",
+   "linkLabel": "Per Scholas — AI Native Software Development"
   }
  ]
 }
