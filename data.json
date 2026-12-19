@@ -3095,6 +3095,56 @@
    ],
    "link": "https://www.perscholas.org/courses/ai-native-software-development/",
    "linkLabel": "Per Scholas — AI Native Software Development"
+  },
+  {
+   "org": "ClearanceJobs — Nationwide Virtual Career Fair (All Clearance Levels)",
+   "what": "Free three-hour virtual career fair for security-cleared professionals, hosted by ClearanceJobs on the Brazen platform, Wednesday 6 January 2027, 12:00 to 3:00 PM ET. Nine participating organisations. Registration is restricted to US citizens holding an active or current federal security clearance. Verified 19 December 2026 against the ClearanceJobs career events listing, the ClearanceJobs candidate eligibility requirements and support pages, and the live Brazen event registration page.",
+   "checked": "2026-12-19",
+   "deadline": "2027-01-06",
+   "facts": [
+    [
+     "Any level, but you need one",
+     "The flyer's ALL CLEARANCE LEVELS banner is widely read as meaning no clearance is required. It means the opposite: any level of clearance is welcome, Secret through TS/SCI, but a clearance is required. ClearanceJobs states that candidate registration is restricted to US citizens with an active or current security clearance issued by the Federal government, with no exceptions."
+    ],
+    [
+     "Active, current, expired",
+     "ClearanceJobs publishes three statuses. Active means your present job requires use of a clearance. Current means you have held a job in the past two years that required use of a clearance. Expired means more than two years have passed since a job that required one. Active and current can register; expired cannot. All jobs posted on the platform require an active or current clearance."
+    ],
+    [
+     "The two-year clock, for vets",
+     "The clock runs from the last job that actually used the clearance, not from the date the investigation closed or the clearance was granted. For a separated service member that is normally the separation date. Anyone who left a cleared role within the last two years is still current and eligible; past that, the platform treats the clearance as expired. Check the date before writing yourself off, and before assuming you still qualify."
+    ],
+    [
+     "Interim clearances count",
+     "Candidates holding an interim security clearance of any level can register. ClearanceJobs asks that interim status be noted in the Clearance Notes section of the profile, and updated once the interim becomes final. This is an eligibility route a lot of people in the middle of the process assume is closed to them."
+    ],
+    [
+     "Register early, not day-of",
+     "ClearanceJobs sends registration lists and candidate information to booth owners 24 to 48 hours before the event, and resumes 24 hours after it. Registering early means recruiters can see your profile and resume before the doors open and can invite you to a scheduled chat. Registering on the morning of 6 January means you arrive unseen."
+    ],
+    [
+     "Ten-minute chats, queue up",
+     "The Brazen platform runs one-to-one chats by text, audio or video, configured to roughly ten minutes each, extendable by the recruiter. Candidates can sit in more than one booth queue at the same time. Across a three-hour event that is realistically eight to twelve conversations if you queue in parallel, and three or four if you queue one at a time."
+    ],
+    [
+     "Scheduled chats: invite only",
+     "Brazen does not let candidates sign themselves up for scheduled chats; a recruiter has to invite them. The invitation is driven by what recruiters can see in advance, which is the completed profile and uploaded resume. That is the mechanism that makes an early, complete registration worth more than an on-time arrival."
+    ],
+    [
+     "Nine orgs, not eight",
+     "The flyer shows eight. The live event page also lists Cayuse Technologies. The full roster is Amentum and L3Harris as premium sponsors, plus Accenture Federal Services, CAE USA, Jacobs, Korn Ferry (US), Lynx Software Technologies, Odyssey Systems Consulting Group and Cayuse Technologies."
+    ],
+    [
+     "Free, and no travel",
+     "There is no cost for candidates to register on ClearanceJobs or to attend the event. It is web-based with no download required, and can be joined from a desktop or a phone at any point during the three hours. A paid Premium candidate product exists but is optional and is not needed to attend."
+    ],
+    [
+     "US citizenship is required",
+     "Beyond the clearance itself, ClearanceJobs registration is restricted to US citizens. Employers at these events have also noted that clearance requirements mean they can only consider US citizens for their roles."
+    ]
+   ],
+   "link": "https://app.brazenconnect.com/events/wl37O",
+   "linkLabel": "ClearanceJobs Nationwide Virtual Career Fair — register on Brazen"
   }
  ]
 }
