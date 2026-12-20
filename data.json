@@ -348,8 +348,8 @@
   },
   {
    "org": "Coalition to Salute America's Heroes — Emergency Financial Aid",
-   "what": "Help with urgent bills for a narrow slice of post-9/11 veterans. The eligibility is far tighter than the name suggests, and it is worth reading before you start.",
-   "checked": "2026-10-23",
+   "what": "Re-verified 20 December 2026 against the Coalition's own application. Far narrower than the name suggests: post-9/11 veteran who served boots-on-the-ground in Iraq or Afghanistan (OIF/OEF/New Dawn or in support in a hostile environment), with a DoD or VA disability rating of 30 percent or greater from a single sustained combat injury, currently in severe financial hardship. Phone interview with a case manager required.",
+   "checked": "2026-12-20",
    "deadline": null,
    "facts": [
     [
@@ -382,8 +382,8 @@
   },
   {
    "org": "Operation Homefront — Critical Financial Assistance",
-   "what": "Short-term help with housing, utilities, food and transport for military families. The application only accepts submissions during a ten-day window each month.",
-   "checked": "2026-10-23",
+   "what": "Re-verified 20 December 2026 against Operation Homefront's own CFA eligibility page. Three categories — Wounded/Ill/Injured, Deployed, General. No separate veteran category. Deployed and General require active duty E-1 to E-6 with DEERS-eligible or legal dependents, and General covers only food assistance and vision care for dependents. A SEPARATED veteran reaches rent, mortgage and utility help only through Wounded/Ill/Injured: post-9/11 line-of-duty wound, illness or injury, honorable or general (under honorable conditions) discharge, within 10 years of separation, no rank or dependent requirement.",
+   "checked": "2026-12-20",
    "deadline": null,
    "facts": [
     [
@@ -416,8 +416,8 @@
   },
   {
    "org": "DAV — Disaster Relief Program",
-   "what": "Financial assistance and supply kits for veterans hit by a disaster. The most open door of the financial-help programs — no membership and no disability rating required.",
-   "checked": "2026-10-23",
+   "what": "FLAGGED 20 December 2026 — not re-verified in this pass. Check before posting.",
+   "checked": "2026-12-20",
    "deadline": null,
    "facts": [
     [
@@ -450,8 +450,8 @@
   },
   {
    "org": "MOAA Charities — Crisis Relief Program",
-   "what": "A one-time grant for a recent crisis. The name reads as officers-only and it is not — their own page says all ranks and branches, which is why most people skip it.",
-   "checked": "2026-10-23",
+   "what": "FLAGGED 20 December 2026 — not re-verified in this pass. Check before posting.",
+   "checked": "2026-12-20",
    "deadline": null,
    "facts": [
     [
@@ -484,8 +484,8 @@
   },
   {
    "org": "HOPE For The Warriors — Critical Needs Assistance",
-   "what": "Rent, mortgage or utility payments plus case management. Post-9/11 only, and explicitly not emergency aid — their own page says to allow three to four weeks.",
-   "checked": "2026-10-23",
+   "what": "FLAGGED 20 December 2026 — partially checked only. Critical Needs provides direct financial assistance plus financial counselling and benefits navigation, but access reportedly depends on grant geography and tends to prioritise post-9/11 households. Not confirmed against a primary source. Check before posting.",
+   "checked": "2026-12-20",
    "deadline": null,
    "facts": [
     [
@@ -518,10 +518,14 @@
   },
   {
    "org": "Gary Sinise Foundation — R.I.S.E.",
-   "what": "Adapted homes, home modifications, adapted vehicles and mobility devices. The gate here is injury severity, not a disability rating — most veterans with a rating will not qualify.",
-   "checked": "2026-10-23",
+   "what": "CORRECTED 20 December 2026: R.I.S.E. (Restoring Independence Supporting Empowerment) is NOT an emergency financial assistance programme. It builds and donates mortgage-free specially adapted smart homes to the most severely wounded post-9/11 veterans and first responders — amputations, traumatic brain injury, burns. Access is by referral from a current programme recipient, not open application. Anyone needing help with a bill this month should not be routed here.",
+   "checked": "2026-12-20",
    "deadline": null,
    "facts": [
+    [
+     "Not emergency cash assistance",
+     "This entry was previously grouped with emergency financial aid programmes. That was wrong. R.I.S.E. is a home-construction programme for catastrophically injured post-9/11 veterans and it requires a referral from a current recipient. A veteran facing eviction needs SSVF on 877-424-3838, not this."
+    ],
     [
      "Who qualifies",
      "Severely wounded or catastrophically injured veterans and first responders. A service-connected rating on its own does not qualify you, and the foundation publishes no numeric threshold to self-screen against."
@@ -548,8 +552,8 @@
   },
   {
    "org": "Bob Hope Critical Financial Assistance Program",
-   "what": "Run by the Elizabeth Dole Foundation. The caregiver applies, not the veteran — and unlike most programs on this list, it has no service-era restriction.",
-   "checked": "2026-10-23",
+   "what": "FLAGGED 20 December 2026 — not re-verified. Carried over from the 58-day-old emergency-assistance sweep and not confirmed against a primary source in this pass. Do not post until checked.",
+   "checked": "2026-12-20",
    "deadline": null,
    "facts": [
     [
