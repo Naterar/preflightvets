@@ -3237,6 +3237,52 @@
    ],
    "link": "https://www.arts.gov/initiatives/blue-star-museums",
    "linkLabel": "Blue Star Museums — the summer programme these seven extend year-round"
+  },
+  {
+   "org": "TSMC Arizona — US Military Veteran Hiring Event",
+   "what": "On-site hiring event for US military veterans and service members at TSMC's Phoenix, Arizona campus on 30 January 2027. TSMC's own posting states semiconductor experience is not required and that this is a hiring event rather than a career fair. Verified 22 December 2026 against TSMC's careers posting (employer reference 1370125766, posted 8 November 2026) and TSMC Arizona's published hiring figures.",
+   "checked": "2026-12-22",
+   "deadline": "2027-01-30",
+   "facts": [
+    [
+     "Applying is the screening",
+     "The decisive mechanic and it is easy to miss. TSMC states that only a limited number of candidates will be selected and sent invitations for specific timeslots to meet with managers. Submitting an application is not registering for an event — it is the gate. TSMC also instructs that filling out education and military experience in the application helps them align the candidate to a position, so those fields do the routing rather than sitting as background."
+    ],
+    [
+     "Interview, not a card swap",
+     "TSMC writes plainly: this is a hiring event and not a career fair. The stated goal is to interview, meet with managers and talent acquisition, and gain the opportunity to work at TSMC. Anyone invited should prepare as for an interview rather than a networking floor."
+    ],
+    [
+     "No experience needed",
+     "The posting states semiconductor experience is NOT required. Separately, TSMC Arizona has said many of its technician roles do not require a college degree, and that equipment and process technician roles are open to veterans and reservists without one."
+    ],
+    [
+     "What TSMC says translates",
+     "A TSMC Arizona representative publicly mapped backgrounds to roles: military logistics to operations and supply chain, systems maintenance to equipment technician, electronics or technology experience to engineering technician, and squad or crew leadership to leadership roles. Useful language for the application's experience fields."
+    ],
+    [
+     "Phoenix, on-site only",
+     "The event is on-site at the TSMC Arizona campus in Phoenix. It is a travel commitment for anyone outside the metro and should be presented that way. An earlier TSMC Arizona veteran event on 3 October drew more than 150 veterans."
+    ],
+    [
+     "No time or address posted",
+     "TSMC's careers posting gives the date but publishes no start time, no street address and no application deadline. Expect those details to arrive with the invitation rather than in advance. Do not state them."
+    ],
+    [
+     "Hiring runs past the event",
+     "TSMC Arizona employs more than 3,500 people and plans to hire approximately 2,500 additional engineers and technicians by 2030 to operate its first three fabs. The careers page is worth watching independently of this one date."
+    ],
+    [
+     "Driven by AI + data centers",
+     "TSMC's Arizona investment now stands at $265 billion, the largest foreign direct investment in a greenfield project in US history, with projections of more than 18,000 direct on-site jobs, 40,000 construction jobs and 20,000 indirect jobs. The expansion is driven by demand from AI, high-performance computing and data centers — the same wave, one layer upstream."
+    ],
+    [
+     "Shortfall is a projection",
+     "Industry workforce analyses from SEMI, the National Science Foundation and McKinsey have put the potential US semiconductor shortfall as high as 157,000 by 2030, with technicians the largest single share rather than PhD engineers. These are industry projections reported secondhand, not TSMC figures, and were deliberately framed as projections on the card."
+    ]
+   ],
+   "link": "https://ro.careers.tsmc.com/job/Phoenix-US-Military-Veteran-Hiring-Event-JAN-2027-AZ-85083/1370125766/",
+   "linkLabel": "TSMC US Military Veteran Hiring Event — apply via TSMC careers"
   }
  ]
 }
