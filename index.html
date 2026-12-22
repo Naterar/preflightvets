@@ -151,6 +151,45 @@ h1 em{font-style:normal;color:var(--red)}
   font-family:var(--mono);font-size:12px;color:var(--dim);letter-spacing:.2px}
 .fresh.stale{color:var(--red)}
 
+
+/* ---- controls: search + category chips. Added because 87 entries with no
+   filter is a scroll, not a lookup. ---- */
+.controls{margin:0 0 10px;padding:20px 22px;background:var(--paper-2);
+  border:2px solid var(--edge);box-shadow:6px 6px 0 rgba(34,214,242,.14)}
+.controls .row{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.search{flex:1 1 320px;min-width:0;display:flex;align-items:center;gap:10px;
+  background:var(--cream);border:2px solid var(--edge);padding:11px 14px}
+.search svg{flex:none;opacity:.75}
+.search input{flex:1;min-width:0;background:transparent;border:0;outline:0;
+  color:var(--ink);font:inherit;font-size:17px}
+.search input::placeholder{color:var(--dim)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.chip{font-family:var(--cond);font-size:13px;font-weight:600;letter-spacing:1.6px;
+  text-transform:uppercase;padding:8px 13px;cursor:pointer;color:var(--navy);
+  background:transparent;border:2px solid var(--edge);user-select:none}
+.chip:hover{border-color:var(--navy)}
+.chip.on{background:var(--navy);color:var(--cream);border-color:var(--navy)}
+.chip .n{opacity:.65;margin-left:6px;font-size:12px}
+.chip.on .n{opacity:.8}
+.tally{font-family:var(--mono);font-size:13px;color:var(--dim);margin-top:14px}
+.tally b{color:var(--red)}
+.clear{font-family:var(--mono);font-size:13px;color:var(--navy);background:none;
+  border:0;cursor:pointer;text-decoration:underline;padding:0;margin-left:10px}
+
+/* ---- the detail now collapses. Open, every card dumped ~7 facts and the page
+   ran to 170k characters. ---- */
+.tagrow{display:flex;gap:7px;flex-wrap:wrap;margin-top:12px}
+.tag{font-family:var(--mono);font-size:11px;letter-spacing:1.2px;text-transform:uppercase;
+  color:var(--tan);border:1px solid var(--rule);padding:3px 8px}
+.more{margin-top:16px}
+.more summary{font-family:var(--cond);font-size:14px;font-weight:600;letter-spacing:1.6px;
+  text-transform:uppercase;color:var(--red);cursor:pointer;padding:9px 0;
+  border-top:1px solid var(--rule);list-style:none}
+.more summary::-webkit-details-marker{display:none}
+.more summary::before{content:"+ ";font-family:var(--mono)}
+.more[open] summary::before{content:"\2212 "}
+.more summary:hover{color:var(--navy)}
+.more .facts{margin-top:4px}
 .note{border:2px dashed var(--rule);padding:24px 25px;color:var(--ink);opacity:.8}
 
 /* ---- verified block ---- */
@@ -218,6 +257,22 @@ footer .sp{flex-grow:1}
       first.</b></p>
       <p class="stamp" id="stamp">// loading</p>
     </div>
+  </div>
+
+
+  <div class="controls">
+    <div class="row">
+      <label class="search">
+        <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="11" cy="11" r="7" fill="none" stroke="#22D6F2" stroke-width="2.4"/>
+          <path d="M16.5 16.5 L21 21" stroke="#22D6F2" stroke-width="2.4" stroke-linecap="round"/>
+        </svg>
+        <input id="q" type="search" placeholder="Search every verified resource &mdash; try &quot;clearance&quot;, &quot;spouse&quot;, &quot;free&quot;"
+               autocomplete="off" spellcheck="false">
+      </label>
+    </div>
+    <div class="chips" id="chips"></div>
+    <div class="tally" id="tally"></div>
   </div>
 
   <div class="sec">
@@ -363,6 +418,32 @@ footer .sp{flex-grow:1}
     return node;
   }
 
+  var LABEL = { jobs:'Jobs & hiring', training:'Training & certs', money:'Money & benefits',
+                education:'Education', family:'Family & spouse', wellbeing:'Wellbeing', other:'Other' };
+  var ORDER = ['jobs','training','money','education','family','wellbeing','other'];
+
+  var ALL = [], TODAY = null;
+  var state = { q: '', tags: {} };
+
+  function blobOf(item) {
+    if (item._blob) return item._blob;
+    var facts = (item.facts || []).map(function (p) { return p[0] + ' ' + p[1]; }).join(' ');
+    item._blob = ((item.org || '') + ' ' + (item.what || '') + ' ' + facts).toLowerCase();
+    return item._blob;
+  }
+
+  function passes(item) {
+    var on = Object.keys(state.tags);
+    if (on.length) {
+      var t = item.tags || ['other'];
+      var hit = false;
+      for (var i = 0; i < t.length; i++) { if (state.tags[t[i]]) { hit = true; break; } }
+      if (!hit) return false;
+    }
+    if (state.q && blobOf(item).indexOf(state.q) === -1) return false;
+    return true;
+  }
+
   function buildEntry(item, daysLeft, opensIn, today) {
     var card = el('article', 'entry' + (daysLeft !== null && daysLeft < 0 ? ' shut' : ''));
     var top = el('div');
@@ -371,14 +452,25 @@ footer .sp{flex-grow:1}
     card.appendChild(el('div', 'org', item.org || 'Untitled'));
     if (item.what) card.appendChild(el('div', 'what', item.what));
 
+    if (Array.isArray(item.tags) && item.tags.length) {
+      var trow = el('div', 'tagrow');
+      item.tags.forEach(function (t) { trow.appendChild(el('span', 'tag', LABEL[t] || t)); });
+      card.appendChild(trow);
+    }
+
+    // collapsed by default: open, the page ran to ~170,000 characters
     if (Array.isArray(item.facts) && item.facts.length) {
+      var det = el('details', 'more');
+      det.appendChild(el('summary', null,
+        item.facts.length + (item.facts.length === 1 ? ' detail' : ' details')));
       var facts = el('dl', 'facts');
       item.facts.forEach(function (pair) {
         if (!Array.isArray(pair) || pair.length < 2) return;
         facts.appendChild(el('dt', null, pair[0]));
         facts.appendChild(el('dd', null, pair[1]));
       });
-      card.appendChild(facts);
+      det.appendChild(facts);
+      card.appendChild(det);
     }
 
     if (item.link) {
@@ -407,29 +499,20 @@ footer .sp{flex-grow:1}
   }
 
   function render(data) {
-    var today = new Date();
-    today.setHours(0, 0, 0, 0);
+    TODAY = new Date();
+    TODAY.setHours(0, 0, 0, 0);
+    ALL = Array.isArray(data.entries) ? data.entries.slice() : [];
+    stampFor(ALL, TODAY);
+    buildChips();
+    paint();
+  }
 
-    var items = Array.isArray(data.entries) ? data.entries.slice() : [];
-    var open = [], shut = [], later = [], checkDates = [];
-
+  function stampFor(items, today) {
+    var checkDates = [];
     items.forEach(function (item) {
       var when = parseDay(item.checked);
       if (when) checkDates.push(when);
-
-      var starts = parseDay(item.opens);
-      if (starts && starts > today) {
-        later.push({ item: item, starts: starts,
-          opensIn: starts.getDate() + ' ' + MONTHS[starts.getMonth()].slice(0, 3) });
-        return;
-      }
-      var due = parseDay(item.deadline);
-      var daysLeft = due ? Math.round((due - today) / MS_DAY) : null;
-      (daysLeft !== null && daysLeft < 0 ? shut : open).push({ item: item, daysLeft: daysLeft });
     });
-
-    // the stamp reports the OLDEST check on the page, not a hand-typed date —
-    // it can only ever overstate how stale things are, never understate it
     if (checkDates.length === items.length && items.length) {
       var oldest = new Date(Math.min.apply(null, checkDates));
       var age = Math.round((today - oldest) / MS_DAY);
@@ -441,6 +524,52 @@ footer .sp{flex-grow:1}
     } else {
       stamp.textContent = '// no check dates recorded';
     }
+  }
+
+  function buildChips() {
+    var box = document.getElementById('chips');
+    var counts = {};
+    ALL.forEach(function (it) {
+      (it.tags || ['other']).forEach(function (t) { counts[t] = (counts[t] || 0) + 1; });
+    });
+    box.textContent = '';
+    ORDER.forEach(function (t) {
+      if (!counts[t]) return;
+      var c = el('span', 'chip');
+      c.appendChild(document.createTextNode(LABEL[t] || t));
+      c.appendChild(el('span', 'n', String(counts[t])));
+      c.setAttribute('role', 'button');
+      c.setAttribute('tabindex', '0');
+      function toggle() {
+        if (state.tags[t]) { delete state.tags[t]; c.className = 'chip'; }
+        else { state.tags[t] = 1; c.className = 'chip on'; }
+        paint();
+      }
+      c.addEventListener('click', toggle);
+      c.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(); }
+      });
+      box.appendChild(c);
+    });
+  }
+
+  function paint() {
+    var today = TODAY;
+    var items = ALL.filter(passes);
+    var open = [], shut = [], later = [];
+
+    items.forEach(function (item) {
+      var when = parseDay(item.checked);
+      var starts = parseDay(item.opens);
+      if (starts && starts > today) {
+        later.push({ item: item, starts: starts,
+          opensIn: starts.getDate() + ' ' + MONTHS[starts.getMonth()].slice(0, 3) });
+        return;
+      }
+      var due = parseDay(item.deadline);
+      var daysLeft = due ? Math.round((due - today) / MS_DAY) : null;
+      (daysLeft !== null && daysLeft < 0 ? shut : open).push({ item: item, daysLeft: daysLeft });
+    });
 
     // soonest deadline first; undated programs after the dated ones
     open.sort(function (a, b) {
@@ -459,25 +588,68 @@ footer .sp{flex-grow:1}
       });
     } else {
       openList.appendChild(el('div', 'note',
-        'Nothing confirmed as open at the moment. New items post first on LinkedIn and land here once checked.'));
+        (state.q || Object.keys(state.tags).length)
+          ? 'Nothing open matches that. Try clearing a filter, or widen the search.'
+          : 'Nothing confirmed as open at the moment. New items post first on LinkedIn and land here once checked.'));
     }
 
-    if (later.length) {
-      laterBlock.hidden = false;
-      laterList.textContent = '';
-      later.forEach(function (row) {
-        laterList.appendChild(buildEntry(row.item, null, row.opensIn, today));
-      });
-    }
+    laterBlock.hidden = !later.length;
+    laterList.textContent = '';
+    later.forEach(function (row) {
+      laterList.appendChild(buildEntry(row.item, null, row.opensIn, today));
+    });
 
-    if (shut.length) {
-      closedBlock.hidden = false;
-      closedList.textContent = '';
-      shut.slice(0, 3).forEach(function (row) {
-        closedList.appendChild(buildEntry(row.item, row.daysLeft, null, today));
+    closedBlock.hidden = !shut.length;
+    closedList.textContent = '';
+    shut.slice(0, 3).forEach(function (row) {
+      closedList.appendChild(buildEntry(row.item, row.daysLeft, null, today));
+    });
+
+    tally(open.length, later.length, shut.length, items.length);
+  }
+
+  function tally(openN, laterN, shutN, total) {
+    var box = document.getElementById('tally');
+    var filtered = state.q || Object.keys(state.tags).length;
+    box.textContent = '';
+    var line = el('span');
+    if (filtered) {
+      line.appendChild(document.createTextNode('// showing '));
+      line.appendChild(el('b', null, String(total)));
+      line.appendChild(document.createTextNode(' of ' + ALL.length + ' \u2014 ' +
+        openN + ' open, ' + laterN + ' upcoming, ' + shutN + ' closed'));
+    } else {
+      line.appendChild(document.createTextNode('// '));
+      line.appendChild(el('b', null, String(ALL.length)));
+      line.appendChild(document.createTextNode(' verified resources \u2014 ' +
+        openN + ' open now, ' + laterN + ' opening later, ' + shutN + ' recently closed'));
+    }
+    box.appendChild(line);
+    if (filtered) {
+      var btn = el('button', 'clear', 'clear filters');
+      btn.type = 'button';
+      btn.addEventListener('click', function () {
+        state.q = ''; state.tags = {};
+        var input = document.getElementById('q');
+        if (input) input.value = '';
+        buildChips(); paint();
       });
+      box.appendChild(btn);
     }
   }
+
+  (function wireSearch() {
+    var input = document.getElementById('q');
+    if (!input) return;
+    var timer = null;
+    input.addEventListener('input', function () {
+      clearTimeout(timer);
+      timer = setTimeout(function () {
+        state.q = input.value.trim().toLowerCase();
+        paint();
+      }, 120);
+    });
+  })();
 
   fetch('data.json', { cache: 'no-store' })
     .then(function (response) {
