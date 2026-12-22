@@ -37,7 +37,10 @@
     ]
    ],
    "link": "https://www.eventzilla.net/o/tricountycareeracademy",
-   "linkLabel": "eventzilla.net — tri-county career academy"
+   "linkLabel": "eventzilla.net — tri-county career academy",
+   "tags": [
+    "training"
+   ]
   },
   {
    "org": "Boots to Books × CompTIA",
@@ -67,7 +70,10 @@
     ]
    ],
    "link": "https://boots2books.com/comptiaevent",
-   "linkLabel": "boots2books.com/comptiaevent"
+   "linkLabel": "boots2books.com/comptiaevent",
+   "tags": [
+    "training"
+   ]
   },
   {
    "org": "OSHA 30 — Construction Safety",
@@ -97,7 +103,10 @@
     ]
    ],
    "link": "https://www.eventzilla.net/o/tricountycareeracademy",
-   "linkLabel": "eventzilla.net — tri-county career academy"
+   "linkLabel": "eventzilla.net — tri-county career academy",
+   "tags": [
+    "training"
+   ]
   },
   {
    "org": "Cleared Job Fair — Herndon, VA",
@@ -127,7 +136,10 @@
     ]
    ],
    "link": "https://clearedjobs.net/events",
-   "linkLabel": "clearedjobs.net/events"
+   "linkLabel": "clearedjobs.net/events",
+   "tags": [
+    "jobs"
+   ]
   },
   {
    "org": "Cleared Job Fair — Hanover, MD",
@@ -153,7 +165,10 @@
     ]
    ],
    "link": "https://clearedjobs.net/events",
-   "linkLabel": "clearedjobs.net/events"
+   "linkLabel": "clearedjobs.net/events",
+   "tags": [
+    "jobs"
+   ]
   },
   {
    "org": "Tutor.com for U.S. Military Families",
@@ -191,7 +206,10 @@
     ]
    ],
    "link": "https://military.tutor.com/eligibility",
-   "linkLabel": "military.tutor.com/eligibility"
+   "linkLabel": "military.tutor.com/eligibility",
+   "tags": [
+    "family"
+   ]
   },
   {
    "org": "Salesforce Military",
@@ -245,7 +263,10 @@
     ]
    ],
    "link": "https://trailhead.salesforce.com/salesforce-military",
-   "linkLabel": "trailhead.salesforce.com/salesforce-military"
+   "linkLabel": "trailhead.salesforce.com/salesforce-military",
+   "tags": [
+    "training"
+   ]
   },
   {
    "org": "Military Lifetime Pass",
@@ -279,7 +300,10 @@
     ]
    ],
    "link": "https://www.nps.gov/planyourvisit/veterans-and-gold-star-families-free-access.htm",
-   "linkLabel": "nps.gov — veterans and Gold Star families free access"
+   "linkLabel": "nps.gov — veterans and Gold Star families free access",
+   "tags": [
+    "wellbeing"
+   ]
   },
   {
    "org": "LinkedIn Premium — free year",
@@ -309,7 +333,10 @@
     ]
    ],
    "link": "https://socialimpact.linkedin.com/programs/veterans/premiumform",
-   "linkLabel": "socialimpact.linkedin.com — veterans programme"
+   "linkLabel": "socialimpact.linkedin.com — veterans programme",
+   "tags": [
+    "training"
+   ]
   },
   {
    "org": "Think GREAT Foundation — Military Spouse Scholarship",
@@ -344,7 +371,11 @@
     ]
    ],
    "link": "https://apply.mykaleidoscope.com/program/thinkGREAT2025",
-   "linkLabel": "apply.mykaleidoscope.com — think great foundation"
+   "linkLabel": "apply.mykaleidoscope.com — think great foundation",
+   "tags": [
+    "education",
+    "family"
+   ]
   },
   {
    "org": "Coalition to Salute America's Heroes — Emergency Financial Aid",
@@ -378,7 +409,10 @@
     ]
    ],
    "link": "https://csah.webauthor.com/go/apply.cfm",
-   "linkLabel": "csah.webauthor.com — application"
+   "linkLabel": "csah.webauthor.com — application",
+   "tags": [
+    "money"
+   ]
   },
   {
    "org": "Operation Homefront — Critical Financial Assistance",
@@ -412,7 +446,10 @@
     ]
    ],
    "link": "https://operationhomefront.org/cfa-eligibility/",
-   "linkLabel": "operationhomefront.org/cfa-eligibility"
+   "linkLabel": "operationhomefront.org/cfa-eligibility",
+   "tags": [
+    "money"
+   ]
   },
   {
    "org": "DAV — Disaster Relief Program",
@@ -446,7 +483,10 @@
     ]
    ],
    "link": "https://www.dav.org/veterans/outreach-programs/disaster-relief/",
-   "linkLabel": "dav.org — disaster relief"
+   "linkLabel": "dav.org — disaster relief",
+   "tags": [
+    "money"
+   ]
   },
   {
    "org": "MOAA Charities — Crisis Relief Program",
@@ -480,7 +520,10 @@
     ]
    ],
    "link": "https://charities.moaa.org/crisisrelief",
-   "linkLabel": "charities.moaa.org/crisisrelief"
+   "linkLabel": "charities.moaa.org/crisisrelief",
+   "tags": [
+    "money"
+   ]
   },
   {
    "org": "HOPE For The Warriors — Critical Needs Assistance",
@@ -514,7 +557,10 @@
     ]
    ],
    "link": "https://www.hopeforthewarriors.org/connect-to-services/",
-   "linkLabel": "hopeforthewarriors.org — connect to services"
+   "linkLabel": "hopeforthewarriors.org — connect to services",
+   "tags": [
+    "money"
+   ]
   },
   {
    "org": "Gary Sinise Foundation — R.I.S.E.",
@@ -548,7 +594,10 @@
     ]
    ],
    "link": "https://www.garysinisefoundation.org/contact",
-   "linkLabel": "garysinisefoundation.org — request help"
+   "linkLabel": "garysinisefoundation.org — request help",
+   "tags": [
+    "money"
+   ]
   },
   {
    "org": "Bob Hope Critical Financial Assistance Program",
@@ -582,7 +631,10 @@
     ]
    ],
    "link": "https://hiddenheroes.org/get-help/hopefund",
-   "linkLabel": "hiddenheroes.org/get-help/hopefund"
+   "linkLabel": "hiddenheroes.org/get-help/hopefund",
+   "tags": [
+    "money"
+   ]
   },
   {
    "org": "ACT Now Education — Weekly Rundown: Nondestructive Testing",
@@ -620,7 +672,10 @@
     ]
    ],
    "link": "https://actnoweducation.org/weekly-rundown",
-   "linkLabel": "actnoweducation.org/weekly-rundown"
+   "linkLabel": "actnoweducation.org/weekly-rundown",
+   "tags": [
+    "training"
+   ]
   },
   {
    "org": "Service to Success — Career Transition Cohort",
@@ -666,7 +721,10 @@
     ]
    ],
    "link": "https://actnoweducation.org/service-to-success-application",
-   "linkLabel": "actnoweducation.org — service to success application"
+   "linkLabel": "actnoweducation.org — service to success application",
+   "tags": [
+    "jobs"
+   ]
   },
   {
    "org": "USO × U.S. Secret Service — Career Opportunities",
@@ -700,7 +758,10 @@
     ]
    ],
    "link": "https://uso.zoom.us/webinar/register/WN_bNvR-GlyTkKUeoypu5CkMw",
-   "linkLabel": "uso.zoom.us — register"
+   "linkLabel": "uso.zoom.us — register",
+   "tags": [
+    "jobs"
+   ]
   },
   {
    "org": "USO — Building a Federal Resume",
@@ -734,7 +795,10 @@
     ]
    ],
    "link": "https://uso.zoom.us/webinar/register/WN_pQg0PpXeSrCvvDtZtYDCyw",
-   "linkLabel": "uso.zoom.us — register"
+   "linkLabel": "uso.zoom.us — register",
+   "tags": [
+    "jobs"
+   ]
   },
   {
    "org": "USO × ACP — MilSpouse Connections That Open Doors",
@@ -776,7 +840,10 @@
     ]
    ],
    "link": "https://uso.zoom.us/webinar/register/WN_v7Jnqw8mQFu_nIbvC-S8lw",
-   "linkLabel": "uso.zoom.us — register"
+   "linkLabel": "uso.zoom.us — register",
+   "tags": [
+    "family"
+   ]
   },
   {
    "org": "Navy Region Mid-Atlantic — 2026 Retiree Summit",
@@ -814,7 +881,10 @@
     ]
    ],
    "link": "https://www.navylifema.com/Summit",
-   "linkLabel": "navylifema.com/Summit"
+   "linkLabel": "navylifema.com/Summit",
+   "tags": [
+    "jobs"
+   ]
   },
   {
    "org": "ACT Now Education × SANS — Veterans Day BootUp CTF",
@@ -860,7 +930,10 @@
     ]
    ],
    "link": "https://www.sans.org/webcasts/veterans-day-capture-flag-orientation-webinar",
-   "linkLabel": "sans.org — orientation webinar"
+   "linkLabel": "sans.org — orientation webinar",
+   "tags": [
+    "family"
+   ]
   },
   {
    "org": "Elizabeth Dole Foundation — Care Groups",
@@ -898,7 +971,10 @@
     ]
    ],
    "link": "https://www.elizabethdolefoundation.org/events/calendar",
-   "linkLabel": "elizabethdolefoundation.org — events"
+   "linkLabel": "elizabethdolefoundation.org — events",
+   "tags": [
+    "wellbeing"
+   ]
   },
   {
    "org": "DVNF — Veterans Resource Fair (Hyattsville, MD)",
@@ -940,7 +1016,10 @@
     ]
    ],
    "link": "https://buytickets.at/disabledveteransnationalfoundation/2110771",
-   "linkLabel": "buytickets.at — pre-register"
+   "linkLabel": "buytickets.at — pre-register",
+   "tags": [
+    "wellbeing"
+   ]
   },
   {
    "org": "Microsoft MSSA — Military Spouse",
@@ -978,7 +1057,11 @@
     ]
    ],
    "link": "https://military.microsoft.com/mssa/militaryspouse",
-   "linkLabel": "military.microsoft.com — MSSA military spouse"
+   "linkLabel": "military.microsoft.com — MSSA military spouse",
+   "tags": [
+    "training",
+    "family"
+   ]
   },
   {
    "org": "DoD MWR Digital Library",
@@ -1024,7 +1107,10 @@
     ]
    ],
    "link": "https://dodmwrlibraries.org",
-   "linkLabel": "dodmwrlibraries.org"
+   "linkLabel": "dodmwrlibraries.org",
+   "tags": [
+    "jobs"
+   ]
   },
   {
    "org": "Margaritaville at Sea",
@@ -1054,7 +1140,10 @@
     ]
    ],
    "link": "https://www.margaritavilleatsea.com/current-offers/thank-you-for-your-service-month",
-   "linkLabel": "Heroes Sail Free offer"
+   "linkLabel": "Heroes Sail Free offer",
+   "tags": [
+    "education"
+   ]
   },
   {
    "org": "Vacations for Warriors",
@@ -1084,7 +1173,10 @@
     ]
    ],
    "link": "https://www.vacations4warriors.org/nominate-a-warrior",
-   "linkLabel": "Nominate a warrior"
+   "linkLabel": "Nominate a warrior",
+   "tags": [
+    "wellbeing"
+   ]
   },
   {
    "org": "Boots to Beaches",
@@ -1110,7 +1202,10 @@
     ]
    ],
    "link": "https://bootstobeaches.org/apply/",
-   "linkLabel": "Boots to Beaches apply"
+   "linkLabel": "Boots to Beaches apply",
+   "tags": [
+    "family"
+   ]
   },
   {
    "org": "Operation ReConnect",
@@ -1140,7 +1235,10 @@
     ]
    ],
    "link": "https://www.operationreconnect.org/veteranaccess",
-   "linkLabel": "Veteran registration"
+   "linkLabel": "Veteran registration",
+   "tags": [
+    "family"
+   ]
   },
   {
    "org": "Operation at Ease",
@@ -1170,7 +1268,10 @@
     ]
    ],
    "link": "https://www.oaeamerica.org/application-information.html",
-   "linkLabel": "Application information"
+   "linkLabel": "Application information",
+   "tags": [
+    "family"
+   ]
   },
   {
    "org": "Project Sanctuary",
@@ -1204,7 +1305,10 @@
     ]
    ],
    "link": "https://projectsanctuary.us/therapeutic-retreats/",
-   "linkLabel": "Therapeutic retreats"
+   "linkLabel": "Therapeutic retreats",
+   "tags": [
+    "wellbeing"
+   ]
   },
   {
    "org": "Red, White & Blue Summit — Hampton Roads, Fall 2026",
@@ -1246,7 +1350,11 @@
     ]
    ],
    "link": "https://qrco.de/redwhiteblue",
-   "linkLabel": "Register — all three"
+   "linkLabel": "Register — all three",
+   "tags": [
+    "jobs",
+    "family"
+   ]
   },
   {
    "org": "Google Launchpad for Veterans — Gen AI Leader 2026",
@@ -1284,7 +1392,10 @@
     ]
    ],
    "link": "https://goo.gle/2026L4Vets",
-   "linkLabel": "Register — access code"
+   "linkLabel": "Register — access code",
+   "tags": [
+    "training"
+   ]
   },
   {
    "org": "Veterans Day free meals — 11 November 2026",
@@ -1330,7 +1441,10 @@
     ]
    ],
    "link": "https://news.va.gov/150505/2026-veterans-day-discounts-free-meals-offers/",
-   "linkLabel": "VA News — 2026 offers"
+   "linkLabel": "VA News — 2026 offers",
+   "tags": [
+    "family"
+   ]
   },
   {
    "org": "Service to Success — Virtual Military & Federal Hiring Fair",
@@ -1372,7 +1486,10 @@
     ]
    ],
    "link": "https://servicetosuccess.com/HiringFair",
-   "linkLabel": "Register — free"
+   "linkLabel": "Register — free",
+   "tags": [
+    "jobs"
+   ]
   },
   {
    "org": "ACT Now Education — SkillBridge: three tech roles",
@@ -1414,7 +1531,10 @@
     ]
    ],
    "link": "mailto:nicole.dhanraj@actnoweducation.org",
-   "linkLabel": "Email to apply"
+   "linkLabel": "Email to apply",
+   "tags": [
+    "training"
+   ]
   },
   {
    "org": "Wounded Warrior Project × USAA — Warrior Secure Start",
@@ -1456,7 +1576,10 @@
     ]
    ],
    "link": "https://www.woundedwarriorproject.org/programs/wwp-registration",
-   "linkLabel": "Register free"
+   "linkLabel": "Register free",
+   "tags": [
+    "training"
+   ]
   },
   {
    "org": "Headlamp (Talent SmartGrid) — veteran role matching",
@@ -1498,7 +1621,11 @@
     ]
    ],
    "link": "https://www.myheadlamp.com/",
-   "linkLabel": "Veteran access — free"
+   "linkLabel": "Veteran access — free",
+   "tags": [
+    "training",
+    "jobs"
+   ]
   },
   {
    "org": "ACT Now Education — free certification directory",
@@ -1528,7 +1655,10 @@
     ]
    ],
    "link": "https://actnoweducation.org/programs",
-   "linkLabel": "The full directory"
+   "linkLabel": "The full directory",
+   "tags": [
+    "training"
+   ]
   },
   {
    "org": "SpouseWorks Scholarship (formerly MyCAA)",
@@ -1574,7 +1704,10 @@
     ]
    ],
    "link": "https://mycaa.militaryonesource.mil/mycaa",
-   "linkLabel": "SpouseWorks portal"
+   "linkLabel": "SpouseWorks portal",
+   "tags": [
+    "education"
+   ]
   },
   {
    "org": "IVMF Onward to Opportunity (O2O)",
@@ -1604,7 +1737,11 @@
     ]
    ],
    "link": "https://ivmf.syracuse.edu/programs/o2o",
-   "linkLabel": "Onward to Opportunity"
+   "linkLabel": "Onward to Opportunity",
+   "tags": [
+    "training",
+    "family"
+   ]
   },
   {
    "org": "SANS Cyber Workforce Academy",
@@ -1630,7 +1767,10 @@
     ]
    ],
    "link": "https://www.sans.org/cyber-academy/",
-   "linkLabel": "SANS Cyber Academies"
+   "linkLabel": "SANS Cyber Academies",
+   "tags": [
+    "training"
+   ]
   },
   {
    "org": "Per Scholas — Vets in Tech",
@@ -1652,7 +1792,10 @@
     ]
    ],
    "link": "https://perscholas.org/veterans/",
-   "linkLabel": "Per Scholas — veterans"
+   "linkLabel": "Per Scholas — veterans",
+   "tags": [
+    "training"
+   ]
   },
   {
    "org": "NPower — free tech training",
@@ -1678,7 +1821,10 @@
     ]
    ],
    "link": "https://www.npower.org/",
-   "linkLabel": "NPower"
+   "linkLabel": "NPower",
+   "tags": [
+    "training"
+   ]
   },
   {
    "org": "Amazon Military — 11 hiring tracks",
@@ -1736,7 +1882,10 @@
     ]
    ],
    "link": "https://www.amazon.jobs/military",
-   "linkLabel": "Amazon Military"
+   "linkLabel": "Amazon Military",
+   "tags": [
+    "jobs"
+   ]
   },
   {
    "org": "Amazon Military Pathways — officer leadership track",
@@ -1774,7 +1923,10 @@
     ]
    ],
    "link": "https://amazon.jobs/content/en/career-programs/pathways",
-   "linkLabel": "Amazon Pathways"
+   "linkLabel": "Amazon Pathways",
+   "tags": [
+    "jobs"
+   ]
   },
   {
    "org": "HHS — Beyond the Uniform: federal hiring webinar",
@@ -1804,7 +1956,10 @@
     ]
    ],
    "link": "https://events.gcc.teams.microsoft.com/event/7a81caf6-57b5-43c9-b774-084b05801d6d@d58addea-5053-4a80-8499-ba4d944910df",
-   "linkLabel": "Register — free"
+   "linkLabel": "Register — free",
+   "tags": [
+    "jobs"
+   ]
   },
   {
    "org": "USAJOBS — federal hiring events calendar",
@@ -1834,7 +1989,10 @@
     ]
    ],
    "link": "https://www.usajobs.gov/Event",
-   "linkLabel": "USAJOBS — events calendar"
+   "linkLabel": "USAJOBS — events calendar",
+   "tags": [
+    "jobs"
+   ]
   },
   {
    "org": "USDA-APHIS — Moore Air Base hiring fair (McAllen, TX)",
@@ -1872,7 +2030,10 @@
     ]
    ],
    "link": "https://www.aphis.usda.gov/careers/job-openings/now-hiring-texas-moore-air-base",
-   "linkLabel": "APHIS — Moore Air Base hiring"
+   "linkLabel": "APHIS — Moore Air Base hiring",
+   "tags": [
+    "jobs"
+   ]
   },
   {
    "org": "Veteran Spouse Network — Coffee Chat (UT Austin)",
@@ -1902,7 +2063,10 @@
     ]
    ],
    "link": "https://veteranspousenetwork.org/events/",
-   "linkLabel": "VSN — event calendar"
+   "linkLabel": "VSN — event calendar",
+   "tags": [
+    "family"
+   ]
   },
   {
    "org": "Miles for Military — free flights for junior enlisted",
@@ -1940,7 +2104,10 @@
     ]
    ],
    "link": "https://www.milesformilitary.org/apply/",
-   "linkLabel": "Miles for Military — apply"
+   "linkLabel": "Miles for Military — apply",
+   "tags": [
+    "money"
+   ]
   },
   {
    "org": "Data Center Operations Technician program (Service to Success, VA)",
@@ -1982,7 +2149,10 @@
     ]
    ],
    "link": "https://forms.monday.com/forms/92b181caf7b96258e1a3327a03646b4a?r=use1",
-   "linkLabel": "Apply — intake form"
+   "linkLabel": "Apply — intake form",
+   "tags": [
+    "jobs"
+   ]
   },
   {
    "org": "Goldman Sachs Ayco — Regional Insight Days",
@@ -2016,7 +2186,10 @@
     ]
    ],
    "link": "https://recruiting360.avature.net/candidates?projectId=24124",
-   "linkLabel": "Register interest"
+   "linkLabel": "Register interest",
+   "tags": [
+    "family"
+   ]
   },
   {
    "org": "Harvard Kennedy School — American Service Fellowship",
@@ -2050,7 +2223,10 @@
     ]
    ],
    "link": "https://www.hks.harvard.edu/american-service-fellowship",
-   "linkLabel": "HKS — official fellowship page"
+   "linkLabel": "HKS — official fellowship page",
+   "tags": [
+    "education"
+   ]
   },
   {
    "org": "Veterans Beekeeping School — Central Ohio (COBA / OSU Extension)",
@@ -2092,7 +2268,10 @@
     ]
    ],
    "link": "https://hb4l.org/veteran-beekeeping-school",
-   "linkLabel": "Details and application"
+   "linkLabel": "Details and application",
+   "tags": [
+    "wellbeing"
+   ]
   },
   {
    "org": "VA Community Employment Coordinator — American Job Center, Lincoln NE",
@@ -2126,7 +2305,10 @@
     ]
    ],
    "link": "https://ajc.lincoln.ne.gov/events/",
-   "linkLabel": "AJC Lincoln — event calendar"
+   "linkLabel": "AJC Lincoln — event calendar",
+   "tags": [
+    "wellbeing"
+   ]
   },
   {
    "org": "Service to Success — SkillBridge job board",
@@ -2160,7 +2342,11 @@
     ]
    ],
    "link": "https://servicetosuccess.com/jobs",
-   "linkLabel": "Service to Success — jobs"
+   "linkLabel": "Service to Success — jobs",
+   "tags": [
+    "training",
+    "jobs"
+   ]
   },
   {
    "org": "ACT Now Education — Weekly Rundown",
@@ -2194,7 +2380,10 @@
     ]
    ],
    "link": "https://www.actnoweducation.org/weekly-rundown",
-   "linkLabel": "ACT Now — Weekly Rundown"
+   "linkLabel": "ACT Now — Weekly Rundown",
+   "tags": [
+    "training"
+   ]
   },
   {
    "org": "ACT Now Education — 10 benefits for military families",
@@ -2232,7 +2421,10 @@
     ]
    ],
    "link": "https://www.actnoweducation.org/",
-   "linkLabel": "ACT Now Education"
+   "linkLabel": "ACT Now Education",
+   "tags": [
+    "family"
+   ]
   },
   {
    "org": "Red, White & Blue Virtual Hiring Fair — Center for Military & Family Advancement",
@@ -2266,7 +2458,10 @@
     ]
    ],
    "link": "https://us02web.zoom.us/meeting/register/qX8hBFPVSjag7GbAx6-aXg",
-   "linkLabel": "Register on Zoom"
+   "linkLabel": "Register on Zoom",
+   "tags": [
+    "jobs"
+   ]
   },
   {
    "org": "ACT Now Education — 15 VA benefits you earned but may not be using",
@@ -2300,7 +2495,10 @@
     ]
    ],
    "link": "https://www.va.gov/housing-assistance/disability-housing-grants/",
-   "linkLabel": "VA.gov disability housing grants"
+   "linkLabel": "VA.gov disability housing grants",
+   "tags": [
+    "money"
+   ]
   },
   {
    "org": "NextOp — Virtual Veteran Information Session with Niagara Power Transformer",
@@ -2334,7 +2532,10 @@
     ]
    ],
    "link": "https://nextopvets.org/event/2-december-2026-virtual-veteran-information-session/",
-   "linkLabel": "Register with NextOp"
+   "linkLabel": "Register with NextOp",
+   "tags": [
+    "jobs"
+   ]
   },
   {
    "org": "MISSION UNITED (United Way Broward) — Veterans Treatment Court mentors",
@@ -2368,7 +2569,10 @@
     ]
    ],
    "link": "https://www.unitedwaybroward.org/form/contact-veteran-mentor-form",
-   "linkLabel": "Contact Veteran Mentor Form"
+   "linkLabel": "Contact Veteran Mentor Form",
+   "tags": [
+    "training"
+   ]
   },
   {
    "org": "SMART Scholarship-for-Service — Department of War",
@@ -2406,7 +2610,10 @@
     ]
    ],
    "link": "https://www.smartscholarship.org/smart",
-   "linkLabel": "SMART Scholarship"
+   "linkLabel": "SMART Scholarship",
+   "tags": [
+    "education"
+   ]
   },
   {
    "org": "VetsinTech — Virtual Employer Meetup",
@@ -2436,7 +2643,10 @@
     ]
    ],
    "link": "https://www.eventbrite.com/e/2003306839685",
-   "linkLabel": "Register on Eventbrite"
+   "linkLabel": "Register on Eventbrite",
+   "tags": [
+    "jobs"
+   ]
   },
   {
    "org": "ACT Now Education Weekly Rundown — From Military Service to Fire Service",
@@ -2466,7 +2676,11 @@
     ]
    ],
    "link": "https://www.actnoweducation.org/weekly-rundown",
-   "linkLabel": "ACT Now Weekly Rundown"
+   "linkLabel": "ACT Now Weekly Rundown",
+   "tags": [
+    "jobs",
+    "training"
+   ]
   },
   {
    "org": "Ready Waypoint / ACT Now Education — Writing your book with AI",
@@ -2496,7 +2710,10 @@
     ]
    ],
    "link": "https://us02web.zoom.us/meeting/register/A1Mb8qPTSmKNKRSbNW5WvA",
-   "linkLabel": "Register on Zoom"
+   "linkLabel": "Register on Zoom",
+   "tags": [
+    "money"
+   ]
   },
   {
    "org": "Gilman-McCain Scholarship — U.S. Department of State",
@@ -2530,7 +2747,11 @@
     ]
    ],
    "link": "https://www.gilmanscholarship.org/program/gilman-mccain-scholarships/",
-   "linkLabel": "Gilman-McCain Scholarship"
+   "linkLabel": "Gilman-McCain Scholarship",
+   "tags": [
+    "education",
+    "family"
+   ]
   },
   {
    "org": "VA + IBM SkillsBuild — free online tech courses",
@@ -2564,7 +2785,10 @@
     ]
    ],
    "link": "https://www.va.gov/education/other-va-education-benefits/ibm-skillsbuild-program/",
-   "linkLabel": "VA IBM SkillsBuild program"
+   "linkLabel": "VA IBM SkillsBuild program",
+   "tags": [
+    "training"
+   ]
   },
   {
    "org": "Clark University SPS × ACT Now Education — tech degrees Q&A",
@@ -2610,7 +2834,10 @@
     ]
    ],
    "link": "https://us02web.zoom.us/meeting/register/8qIYkgGZRFy6Jl7vFuRXXQ",
-   "linkLabel": "Register on Zoom"
+   "linkLabel": "Register on Zoom",
+   "tags": [
+    "education"
+   ]
   },
   {
    "org": "Duty to Data Center — ACT Now Education × Service to Success",
@@ -2660,7 +2887,10 @@
     ]
    ],
    "link": "https://servicetosuccess.com/dutytodatacenter",
-   "linkLabel": "Apply via Service to Success"
+   "linkLabel": "Apply via Service to Success",
+   "tags": [
+    "training"
+   ]
   },
   {
    "org": "SpouseWorks Scholarship (formerly MyCAA) — Military OneSource",
@@ -2710,7 +2940,10 @@
     ]
    ],
    "link": "https://spouseworks.militaryonesource.mil",
-   "linkLabel": "SpouseWorks — check eligibility"
+   "linkLabel": "SpouseWorks — check eligibility",
+   "tags": [
+    "education"
+   ]
   },
   {
    "org": "SkillBridge IT roles — ACT Now Education × Service to Success",
@@ -2752,7 +2985,10 @@
     ]
    ],
    "link": "https://actnoweducation.org/skillbridge",
-   "linkLabel": "View both roles & apply"
+   "linkLabel": "View both roles & apply",
+   "tags": [
+    "training"
+   ]
   },
   {
    "org": "Scholarship America — Veteran Scholarship for Educators",
@@ -2798,7 +3034,10 @@
     ]
    ],
    "link": "https://scholarshipamerica.org/scholarship/veteranscholarship/",
-   "linkLabel": "Apply — Scholarship America"
+   "linkLabel": "Apply — Scholarship America",
+   "tags": [
+    "education"
+   ]
   },
   {
    "org": "Five free tech training routes for the military community",
@@ -2848,7 +3087,10 @@
     ]
    ],
    "link": "https://www.sans.org/cyber-academy",
-   "linkLabel": "SANS Cyber Academy (one of five)"
+   "linkLabel": "SANS Cyber Academy (one of five)",
+   "tags": [
+    "training"
+   ]
   },
   {
    "org": "Code Platoon — Intro to Coding LIVE",
@@ -2894,7 +3136,10 @@
     ]
    ],
    "link": "https://launchyourcareer.codeplatoon.org/intro-coding-live",
-   "linkLabel": "Enrol — Code Platoon"
+   "linkLabel": "Enrol — Code Platoon",
+   "tags": [
+    "training"
+   ]
   },
   {
    "org": "VET TEC 2.0 — US Department of Veterans Affairs",
@@ -2948,7 +3193,11 @@
     ]
    ],
    "link": "https://www.va.gov/education/other-va-education-benefits/vet-tec-2/",
-   "linkLabel": "Apply — VA.gov"
+   "linkLabel": "Apply — VA.gov",
+   "tags": [
+    "training",
+    "education"
+   ]
   },
   {
    "org": "VA Partial Claim Program — foreclosure avoidance",
@@ -2998,7 +3247,10 @@
     ]
    ],
    "link": "https://www.va.gov/housing-assistance/home-loans/trouble-making-payments/",
-   "linkLabel": "VA — help to avoid foreclosure"
+   "linkLabel": "VA — help to avoid foreclosure",
+   "tags": [
+    "money"
+   ]
   },
   {
    "org": "STARCOM Virtual Career Fair — U.S. Space Force civilian direct hire",
@@ -3048,7 +3300,10 @@
     ]
    ],
    "link": "https://www.usajobs.gov/Event/5816",
-   "linkLabel": "USAJOBS — STARCOM Virtual Career Fair"
+   "linkLabel": "USAJOBS — STARCOM Virtual Career Fair",
+   "tags": [
+    "jobs"
+   ]
   },
   {
    "org": "Per Scholas — AI Native Software Development",
@@ -3098,7 +3353,10 @@
     ]
    ],
    "link": "https://www.perscholas.org/courses/ai-native-software-development/",
-   "linkLabel": "Per Scholas — AI Native Software Development"
+   "linkLabel": "Per Scholas — AI Native Software Development",
+   "tags": [
+    "training"
+   ]
   },
   {
    "org": "ClearanceJobs — Nationwide Virtual Career Fair (All Clearance Levels)",
@@ -3148,7 +3406,10 @@
     ]
    ],
    "link": "https://app.brazenconnect.com/events/wl37O",
-   "linkLabel": "ClearanceJobs Nationwide Virtual Career Fair — register on Brazen"
+   "linkLabel": "ClearanceJobs Nationwide Virtual Career Fair — register on Brazen",
+   "tags": [
+    "jobs"
+   ]
   },
   {
    "org": "DAV / RecruitMilitary — San Antonio Veterans Job Fair",
@@ -3190,7 +3451,10 @@
     ]
    ],
    "link": "https://my.recruitmilitary.com/events/san-antonio-veterans-job-fair-january-14-2027",
-   "linkLabel": "San Antonio Veterans Job Fair — register free via RecruitMilitary"
+   "linkLabel": "San Antonio Veterans Job Fair — register free via RecruitMilitary",
+   "tags": [
+    "jobs"
+   ]
   },
   {
    "org": "Seven museums — free admission for military families, year-round",
@@ -3236,7 +3500,10 @@
     ]
    ],
    "link": "https://www.arts.gov/initiatives/blue-star-museums",
-   "linkLabel": "Blue Star Museums — the summer programme these seven extend year-round"
+   "linkLabel": "Blue Star Museums — the summer programme these seven extend year-round",
+   "tags": [
+    "family"
+   ]
   },
   {
    "org": "TSMC Arizona — US Military Veteran Hiring Event",
@@ -3282,7 +3549,10 @@
     ]
    ],
    "link": "https://ro.careers.tsmc.com/job/Phoenix-US-Military-Veteran-Hiring-Event-JAN-2027-AZ-85083/1370125766/",
-   "linkLabel": "TSMC US Military Veteran Hiring Event — apply via TSMC careers"
+   "linkLabel": "TSMC US Military Veteran Hiring Event — apply via TSMC careers",
+   "tags": [
+    "jobs"
+   ]
   }
  ]
 }
