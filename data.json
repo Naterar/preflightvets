@@ -3747,6 +3747,53 @@
       ],
       "link": "https://www.theamericancollege.edu/learn/scholarships",
       "linkLabel": "Scholarships at The American College"
+    },
+    {
+      "org": "Vets Who Code, Siemens Expedite for Vets, U of Arizona AI/ML, Hiring Our Heroes",
+      "what": "Four free AI and software training routes for the military community, verified alongside the existing Per Scholas and VA/IBM SkillsBuild entries as part of a six-programme round-up.",
+      "checked": "2026-12-26",
+      "deadline": "2027-03-15",
+      "tags": [
+        "training",
+        "education",
+        "jobs"
+      ],
+      "facts": [
+        [
+          "VWC: prework is the gate",
+          "Vets Who Code's own order is prework FIRST, then apply (about 12 minutes), then interview. Their prework repo states 40-60 hours, self-paced, required - and completing it is what qualifies you for an interview. The cohort start date is not the start date; the prework is."
+        ],
+        [
+          "VWC: hours conflict",
+          "Their programme pages state 20-30 hours a week for 17 weeks. Their FAQ states 16 hours a week (8 live, 8 self-guided). Both are on their own site. Ask which applies to the cohort."
+        ],
+        [
+          "VWC: what it is",
+          "Free, remote-first, 17 weeks, for US veterans, service members and military spouses. Curriculum is the Hashflag Stack: 25 modules in four phases - Foundations, Software Engineering, AI Engineering (6 weeks, 8 modules), Production Mastery. Operating since 2014. FLAGGED: their placement-rate and alumni-earnings figures are their own marketing claims, not independently verified."
+        ],
+        [
+          "VWC: no start date found",
+          "A third-party flyer gave 5 April 2027 as the cohort start. Their own pages say '2027 Cohort - Applications Open' without naming a start date. FLAGGED: confirm directly."
+        ],
+        [
+          "Siemens: 5,000 seat cap",
+          "Expedite for Vets has no published deadline because it is capped: Siemens announced free access for UP TO 5,000 active-duty personnel and veterans. The constraint is seats, not dates."
+        ],
+        [
+          "Siemens: ABET-recognised",
+          "The Expedite - Skills for Industry microcredential is a free, ABET-recognised, four-course (about 40 hour) credential in AI, digitalisation, advanced manufacturing and infrastructure. For active-duty service members and veterans. siemens.com/expedite-for-vets"
+        ],
+        [
+          "U of Arizona AI/ML",
+          "CyberSkills2Work AI/ML Specialist Pathway: online and asynchronous, runs 15 April to 15 September 2027. Applications rolling from 15 October 2026, stated application deadline 15 March 2027. Requires US citizenship or permanent residency, diploma or GED, basic IT skills. FLAGGED: a third-party listing claims three funded AWS certification exams - confirm with the programme."
+        ],
+        [
+          "HOH: three January events",
+          "AI for Your Military Transition, 12 January 2027, 1-2 PM ET - prompt writing, translating military experience, spotting transferable skills. Also on their events page: Planning Your Post-Military Career, 7 January, 1-2 PM ET; and a SkillBridge Fellowships information session the same evening as the AI webinar, 12 January, 7:30-8 PM ET. events.hiringourheroes.org"
+        ]
+      ],
+      "link": "https://vetswhocode.io/for-veterans/free-software-engineering-training",
+      "linkLabel": "Vets Who Code - free software engineering training"
     }
   ]
 }
