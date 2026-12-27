@@ -3794,6 +3794,53 @@
       ],
       "link": "https://vetswhocode.io/for-veterans/free-software-engineering-training",
       "linkLabel": "Vets Who Code - free software engineering training"
+    },
+    {
+      "org": "VA Accelerated Payments Program (Montgomery GI Bill, high-tech)",
+      "what": "A lump sum of up to 60% of tuition and fees for approved high-cost, high-technology programmes, paid instead of regular monthly Montgomery GI Bill payments. Open year-round via the school's VA certifying official. Almost entirely unused.",
+      "checked": "2026-12-27",
+      "deadline": "rolling",
+      "tags": [
+        "money",
+        "education",
+        "training"
+      ],
+      "facts": [
+        [
+          "3 users in all of FY2025",
+          "VA's own FY2025 Annual Benefits Report, Education, page 158, table of unique beneficiaries and payments: 3 unique beneficiaries, $6,000 total paid. The same page describes 'a 300 percent increase in the participants under this program in fiscal year 2025 compared to fiscal year 2024' - which at three people implies roughly one the year before."
+        ],
+        [
+          "Up to 60%, not a flat 60%",
+          "38 CFR 21.7076 defines it as 'a lump sum payment of a MAXIMUM of 60 percent of the charged tuition and fees'. If remaining entitlement will not cover 60%, VA pays based on actual remaining entitlement."
+        ],
+        [
+          "The trade is near par",
+          "On a $20,000 two-month course at the $2,601 monthly rate: regular route pays $5,202 for 2 months of entitlement; accelerated pays $12,000 for about 4.6 months. The extra $6,798 costs 2.6 extra months, worth about $6,763 later. It converts future entitlement into present cash at roughly face value - a timing decision, not extra benefit."
+        ],
+        [
+          "Who qualifies",
+          "MGIB-AD (Chapter 30), or MGIB-SR / REAP for non-degree programmes of 2 years or less. Programme must be VA-approved, high-cost and high-tech. Tuition and fees must exceed 200% of the regular benefit otherwise payable. Applicant certifies intent to seek employment in a VA-defined high-tech industry. NOT available under Post-9/11 or Chapter 35."
+        ],
+        [
+          "Selected Reserve is broader",
+          "VA's School Certifying Official Handbook states that for Chapter 1606 it applies to non-college-degree programmes of less than two years and 'does not specify that they must be high tech programs'. Worth asking about - this is wider than most summaries say."
+        ],
+        [
+          "Paid per term",
+          "Accelerated payments are made one semester, quarter or term at a time. For a programme not offered on a term basis, the lump sum covers the entire programme."
+        ],
+        [
+          "Current rates",
+          "MGIB-AD full time: $2,601/month at the 3-year rate, $2,110 at the 2-year rate, effective 1 October 2026 to 30 September 2027. MGIB-SR: $508/month. MGIB-AD provides up to 36 months of entitlement."
+        ],
+        [
+          "How to start",
+          "There is no public application form - you go through your school's VA certifying official, who confirms whether the programme is approved for accelerated payments and submits it. Expect to have to explain the programme to them; with three users nationwide most officials will not have processed one."
+        ]
+      ],
+      "link": "https://www.va.gov/education/about-gi-bill-benefits/how-to-use-benefits/accelerated-payments/",
+      "linkLabel": "VA accelerated payments page"
     }
   ]
 }
