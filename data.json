@@ -454,7 +454,7 @@
     {
       "org": "DAV — Disaster Relief Program",
       "what": "FLAGGED 20 December 2026 — not re-verified in this pass. Check before posting.",
-      "checked": "2026-12-20",
+      "checked": "2026-12-28",
       "deadline": null,
       "facts": [
         [
@@ -480,6 +480,10 @@
         [
           "Limit",
           "One per family, per disaster. No dollar amount is published."
+        ],
+        [
+          "Scale, indicative only",
+          "A third-party summary citing DAV reports over $326,000 paid to 450 veterans in 2025, which averages near $724. FLAGGED: that figure comes from a secondary source, not DAV's own page, and DAV publishes no grant amount. Treat it as a rough sense of scale, not a number to quote."
         ]
       ],
       "link": "https://www.dav.org/veterans/outreach-programs/disaster-relief/",
@@ -491,32 +495,40 @@
     {
       "org": "MOAA Charities — Crisis Relief Program",
       "what": "FLAGGED 20 December 2026 — not re-verified in this pass. Check before posting.",
-      "checked": "2026-12-20",
+      "checked": "2026-12-28",
       "deadline": null,
       "facts": [
         [
+          "Awards exceed the stated cap",
+          "The application page says up to $1,000, but MOAA Charities' own October 2026 roundtable gives 2026 actuals: 8% of awards under $1,000, 78% between $1,000 and $1,999, 9% between $2,000 and $2,999, 5% over $3,000. Average works out near $1,361. Do not talk yourself out of applying because your need is above $1,000."
+        ],
+        [
+          "71% approval rate",
+          "2026 year to date: 810 applications, 578 approved, $787,000 awarded. Lifetime close to $1.8M to over 1,600 individuals and families. Roughly seven in ten applicants are funded."
+        ],
+        [
+          "Fast by relief standards",
+          "MOAA's own material: the application takes under 20 minutes, and funds reach approved applicants' bank accounts within a week of approval."
+        ],
+        [
+          "No disability rating needed",
+          "MOAA states there is no VA disability rating requirement, describing it as bridging the gap for the 12 million veterans without a rating."
+        ],
+        [
           "Who qualifies",
-          "All ranks and branches. Active duty including Guard and Reserve, veterans with honorable or general discharge, spouses, surviving spouses, and caregivers of eligible service members or veterans."
+          "Active duty including Guard and Reserve, veterans with Honorable or General (Under Honorable Conditions) discharge, spouses and surviving spouses, and caregivers of eligible service members or veterans. All ranks and all branches. Other-than-honorable and dishonorable discharges are not accepted."
         ],
         [
           "Conditions",
-          "The crisis must have happened within the past 12 months, you must show financial need, and you must not have a prior felony conviction."
-        ],
-        [
-          "Amount",
-          "A one-time grant up to $1,000. One grant per person, per household. Receipts due within 30 days."
+          "The crisis must have occurred within the past 12 months, you must demonstrate financial need, and you must not have a prior felony conviction. One grant per person, per household. Receipts due within 30 days."
         ],
         [
           "Covers",
-          "Housing, utilities, auto, medical and insurance, and other critical needs. Not legal fees or child support."
+          "Housing (rent, mortgage, repairs), utilities and essential bills including electric, water, internet and groceries, auto expenses including repairs and loans or leases, medical and insurance bills, and other critical needs case by case. NOT legal fees or child support, and not business expenses."
         ],
         [
-          "Timing",
-          "Decision generally in 7–14 business days, then 5–7 days to disburse."
-        ],
-        [
-          "Check first",
-          "A second MOAA page describes this as relief for a natural disaster or national emergency, while the program page sets no such limit. Call 800-234-6622 or email relief@moaa.org to confirm your situation qualifies before applying."
+          "Three figures in circulation",
+          "RESOLVED: a MOAA Foundation chapter document states up to $500 per household and frames the programme around natural disasters and declared emergencies; the live application portal states up to $1,000 with no disaster limit; actual 2026 awards mostly ran $1,000-$1,999. Go by the application portal and apply regardless of whether your crisis is a disaster."
         ]
       ],
       "link": "https://charities.moaa.org/crisisrelief",
@@ -528,20 +540,24 @@
     {
       "org": "HOPE For The Warriors — Critical Needs Assistance",
       "what": "FLAGGED 20 December 2026 — partially checked only. Critical Needs provides direct financial assistance plus financial counselling and benefits navigation, but access reportedly depends on grant geography and tends to prioritise post-9/11 households. Not confirmed against a primary source. Check before posting.",
-      "checked": "2026-12-20",
+      "checked": "2026-12-28",
       "deadline": null,
       "facts": [
         [
-          "Who qualifies",
-          "Post-9/11 only — service members, veterans, military spouses, caregivers and family members. Also veterans experiencing homelessness and survivors of military sexual trauma."
+          "Post-9/11 only",
+          "Serves post-9/11 service members, veterans and family members. Expanded beyond the original combat-wounded focus to include post-9/11 veterans experiencing homelessness and post-9/11 survivors of military sexual trauma."
         ],
         [
-          "Not emergency aid",
-          "Their own wording: support may take 3–4 weeks to process. If you need money this week, start elsewhere and let this run in parallel."
+          "Not emergency aid - theirs",
+          "Their own listings carry the warning in plain terms: the Critical Needs programme is not an emergency financial assistance programme, and because of request volume assistance can take 3-4 weeks to process. If rent is due this week, start elsewhere and run this in parallel."
+        ],
+        [
+          "What it is for",
+          "Short-term, imminent financial need - sudden loss of income, delays in VA claims processing, increased care needs as an injury progresses, unexpected expenses - alongside help assessing your finances for the longer term."
         ],
         [
           "Covers",
-          "Rent, mortgage or utilities, paid direct, plus case management, financial education and referrals."
+          "Rent, mortgage or utilities, paid direct to the provider, plus case management, financial education and referrals."
         ],
         [
           "Does not cover",
@@ -549,11 +565,7 @@
         ],
         [
           "How to apply",
-          "Short form through Connect to Services, then an intake call where eligibility is confirmed."
-        ],
-        [
-          "No cap stated",
-          "No dollar limit, lifetime limit or waiting period is published."
+          "Short form through Connect to Services on their site, then an intake call where eligibility is confirmed. No dollar cap, lifetime limit or waiting period is published."
         ]
       ],
       "link": "https://www.hopeforthewarriors.org/connect-to-services/",
@@ -602,35 +614,39 @@
     {
       "org": "Bob Hope Critical Financial Assistance Program",
       "what": "FLAGGED 20 December 2026 — not re-verified. Carried over from the 58-day-old emergency-assistance sweep and not confirmed against a primary source in this pass. Do not post until checked.",
-      "checked": "2026-12-20",
+      "checked": "2026-12-28",
       "deadline": null,
       "facts": [
         [
-          "Who qualifies",
-          "The caregiver applies, not the veteran. Adults 18 and over providing care to a wounded, ill or injured veteran or service member — any era. Survivors who provided care within the last 12 months are included."
+          "Caregiver applies, any era",
+          "The caregiver applies, not the veteran. Adults 18 and over caring for a wounded, ill or injured veteran or service member, all eras of service. Run by the Elizabeth Dole Foundation with the Bob & Dolores Hope Foundation."
         ],
         [
-          "Income",
-          "Household income must generally be $150,000 or below, with consideration for extraordinary or life-altering circumstances."
+          "Income test",
+          "Household income must generally be $150,000 or below, with, in their words, thoughtful consideration for caregiver households experiencing extraordinary or life-altering events."
         ],
         [
-          "Covers",
-          "Housing, utilities, transportation and household stability. Paid straight to the vendor, so you will need a W-9 from them — getting it early prevents delays."
+          "Have these ready",
+          "Intake asks for one of: DD214, VA or DoD ID, VA Benefits Award Letter, or VA Caregiver Award Letter. Having one to hand speeds the intake call."
+        ],
+        [
+          "Paid to the vendor",
+          "Funds go straight to the vendor, who must be legally able to receive taxable income in the US - a citizen, green card holder or permanent resident able to provide a W-9 and an SSN or ITIN. Get that from the vendor early; it is the usual cause of delay."
         ],
         [
           "Timing",
-          "4–6 weeks before the team contacts you to schedule an intake call, and 6–8 weeks from application to payment. Open continuously, no deadline."
+          "Expect 4-6 weeks before the team schedules an intake call and 6-8 weeks from application to payment. Open continuously, no deadline. Not the programme to call when rent is due Friday."
         ],
         [
-          "Urgent needs",
-          "Email resourcenavigation@elizabethdolefoundation.org with Urgent Support in the subject line rather than waiting on the form."
+          "Urgent and disaster routes",
+          "For urgent needs email resourcenavigation@elizabethdolefoundation.org with 'Urgent Support' in the subject rather than waiting on the form. The same fund also runs a dedicated channel for caregivers hit by natural disasters. General contact: financialsupport@elizabethdolefoundation.org, (202) 249-7170."
         ],
         [
           "Reapplying",
-          "Previous applicants may apply again if new or extraordinary circumstances arise. Everyone eligible gets resource navigation whether or not they are funded."
+          "Previous applicants may apply again if new or extraordinary circumstances arise. Everyone eligible receives resource navigation whether or not they are funded."
         ]
       ],
-      "link": "https://hiddenheroes.org/get-help/hopefund",
+      "link": "https://hiddenheroes.org/get-immediate-help/hopefund/",
       "linkLabel": "hiddenheroes.org/get-help/hopefund",
       "tags": [
         "money"
@@ -3888,6 +3904,53 @@
       ],
       "link": "https://www.moaa.org/content/events/transition-and-career/moaa-series-land-your-dream-job-2027/",
       "linkLabel": "MOAA Finding Your Dream Job series"
+    },
+    {
+      "org": "Veteran Spouse Network - Leveraging AI in Your Job Search",
+      "what": "Free virtual session on using AI in a job search, including getting a resume through AI screening. Wednesday 6 January 2027, 1-2 p.m. ET / 12-1 p.m. CT / 10-11 a.m. PT. Registration closes 72 hours ahead.",
+      "checked": "2026-12-29",
+      "deadline": "2027-01-03",
+      "tags": [
+        "training",
+        "jobs",
+        "family"
+      ],
+      "facts": [
+        [
+          "72-hour rule, not a date",
+          "VSN's own wording: 'You must register at least 72 hours before an event.' That is a standing rule across everything they run, not a one-off cutoff. For the 6 January session it lands at 1:00 p.m. Eastern / 12:00 p.m. Central / 10:00 a.m. Pacific on Saturday 3 January."
+        ],
+        [
+          "15 minutes and you are out",
+          "Their page: 'participants who join more than 15 minutes late may not be admitted.' Be in by 1:15 p.m. Eastern. They also advise joining from a quiet space with the Zoom link ready from the confirmation email."
+        ],
+        [
+          "Divorced + widowed count",
+          "Eligibility is wider than most summaries state: spouses and partners of active-duty members or post-service veterans; family members and caregivers; DIVORCEES and WIDOWS/WIDOWERS of service members or veterans; service members and veterans themselves; job seekers AND people already employed. Their page adds that eligibility varies by session."
+        ],
+        [
+          "Free, confirmed",
+          "Their FAQ: 'No, all events are completely free to attend.'"
+        ],
+        [
+          "What it covers",
+          "How AI affects hiring and how to optimise a resume for AI screening; strategies for using AI tools in a job search and for career growth; and connecting with peers about AI in the workplace. No presenter is named on the page."
+        ],
+        [
+          "Who runs it",
+          "The Veteran Spouse Network is a nationwide, non-clinical peer support network based at the University of Texas at Austin's Institute for Military & Veteran Family Wellness. Expect peer discussion, not a clinical service. See also the VSN Coffee Chat entry already in this ledger."
+        ],
+        [
+          "Same-day conflict",
+          "The ClearanceJobs Nationwide Virtual Career Fair runs the same day, 6 January, 12:00-3:00 p.m. Eastern. This session sits inside that window. Anyone holding a clearance has to choose or plan around the hour."
+        ],
+        [
+          "Canonical time is Central",
+          "The event page and its calendar link use America/Chicago: 12:00-1:00 p.m. CST. Everything else is a conversion from that."
+        ]
+      ],
+      "link": "https://veteranspousenetwork.org/event/leveraging-ai-in-your-job-search-3/2027-01-06/",
+      "linkLabel": "Register - Veteran Spouse Network"
     }
   ]
 }
